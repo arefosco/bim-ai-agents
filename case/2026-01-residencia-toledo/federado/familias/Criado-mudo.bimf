@@ -1,0 +1,269 @@
+{
+ "name": "Criado-mudo",
+ "category": "furniture",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 500
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 500
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 500
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 04 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Criado-mudo - 500x500x500": {
+   "Width": 500,
+   "Depth": 500,
+   "Height": 500
+  },
+  "Criado-mudo - 450x400x500": {
+   "Width": 450,
+   "Depth": 400,
+   "Height": 500
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+25",
+     "-Depth/2+25"
+    ],
+    [
+     "Width/2-25",
+     "-Depth/2+25"
+    ],
+    [
+     "Width/2-25",
+     "Depth/2-35"
+    ],
+    [
+     "-Width/2+25",
+     "Depth/2-35"
+    ]
+   ],
+   "from": 0,
+   "to": 90,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2",
+     "Depth/2-18"
+    ]
+   ],
+   "from": 90,
+   "to": "Height-25",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2-10",
+     "-Depth/2-10"
+    ],
+    [
+     "Width/2+10",
+     "-Depth/2-10"
+    ],
+    [
+     "Width/2+10",
+     "Depth/2+10"
+    ],
+    [
+     "-Width/2-10",
+     "Depth/2+10"
+    ]
+   ],
+   "from": "Height-25",
+   "to": "Height",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+8",
+     "Depth/2-18"
+    ],
+    [
+     "Width/2-8",
+     "Depth/2-18"
+    ],
+    [
+     "Width/2-8",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+8",
+     "Depth/2"
+    ]
+   ],
+   "from": 105,
+   "to": "Height/2",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+8",
+     "Depth/2-18"
+    ],
+    [
+     "Width/2-8",
+     "Depth/2-18"
+    ],
+    [
+     "Width/2-8",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+8",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height/2+4",
+   "to": "Height-35",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-70",
+     "Depth/2"
+    ],
+    [
+     "70",
+     "Depth/2"
+    ],
+    [
+     "70",
+     "Depth/2+18"
+    ],
+    [
+     "-70",
+     "Depth/2+18"
+    ]
+   ],
+   "from": "Height/4+60",
+   "to": "Height/4+75",
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-70",
+     "Depth/2"
+    ],
+    [
+     "70",
+     "Depth/2"
+    ],
+    [
+     "70",
+     "Depth/2+18"
+    ],
+    [
+     "-70",
+     "Depth/2+18"
+    ]
+   ],
+   "from": "Height*3/4+10",
+   "to": "Height*3/4+25",
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-18"
+    ],
+    [
+     "Width/2",
+     "Depth/2-18"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "name": "Condensadora Split",
+ "category": "generic",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 780
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 290
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 540
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 50 06 04 00 00 00"
+  }
+ ],
+ "types": {
+  "Condensadora split - 9000 a 12000 BTU 780x290x540": {},
+  "Condensadora split - 18000 BTU 850x330x650": {
+   "Width": 850,
+   "Depth": 330,
+   "Height": 650
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2-0"
+    ],
+    [
+     "-Width/2+30",
+     "-Depth/2-0"
+    ],
+    [
+     "-Width/2+30",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": 0,
+   "to": 40,
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-30",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "Width/2-30",
+     "Depth/2"
+    ]
+   ],
+   "from": 0,
+   "to": 40,
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": 40,
+   "to": "Height",
+   "material": "Esmalte branco",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+3"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2+3"
+    ]
+   ],
+   "from": 40,
+   "to": "Height",
+   "material": "Esmalte branco",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-60",
+     "-Depth/2+40"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+40"
+    ],
+    [
+     "Width/2",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2-30"
+    ]
+   ],
+   "from": 80,
+   "to": 180,
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xz",
+   "sketch": [
+    {
+     "centre": [
+      "-Width/2+Width*0.40",
+      "Height*0.52+20"
+     ],
+     "radius": "min(Width*0.30,Height*0.38)"
+    },
+    {
+     "centre": [
+      "-Width/2+Width*0.40",
+      "Height*0.52+20"
+     ],
+     "radius": "min(Width*0.30,Height*0.38)-8"
+    },
+    {
+     "centre": [
+      "-Width/2+Width*0.40",
+      "Height*0.52+20"
+     ],
+     "radius": "min(Width*0.30,Height*0.38)-40"
+    },
+    {
+     "centre": [
+      "-Width/2+Width*0.40",
+      "Height*0.52+20"
+     ],
+     "radius": "min(Width*0.30,Height*0.38)-48"
+    },
+    {
+     "centre": [
+      "-Width/2+Width*0.40",
+      "Height*0.52+20"
+     ],
+     "radius": "min(Width*0.30,Height*0.38)-80"
+    },
+    {
+     "centre": [
+      "-Width/2+Width*0.40",
+      "Height*0.52+20"
+     ],
+     "radius": "min(Width*0.30,Height*0.38)-88"
+    }
+   ],
+   "from": "Depth/2",
+   "to": "Depth/2+6",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+Width*0.40-4",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+Width*0.40+4",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+Width*0.40+4",
+     "Depth/2+6"
+    ],
+    [
+     "-Width/2+Width*0.40-4",
+     "Depth/2+6"
+    ]
+   ],
+   "from": "(Height*0.52+20)-(min(Width*0.30,Height*0.38))",
+   "to": "(Height*0.52+20)+(min(Width*0.30,Height*0.38))",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+Width*0.40-(min(Width*0.30,Height*0.38))",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+Width*0.40+(min(Width*0.30,Height*0.38))",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+Width*0.40+(min(Width*0.30,Height*0.38))",
+     "Depth/2+6"
+    ],
+    [
+     "-Width/2+Width*0.40-(min(Width*0.30,Height*0.38))",
+     "Depth/2+6"
+    ]
+   ],
+   "from": "(Height*0.52+20)-4",
+   "to": "(Height*0.52+20)+4",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xz",
+   "circle": {
+    "centre": [
+     "-Width/2+Width*0.40",
+     "Height*0.52+20"
+    ],
+    "radius": 35
+   },
+   "from": "Depth/2",
+   "to": "Depth/2+22",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2+30"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+30"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ]
+   ]
+  }
+ ],
+ "ifc": {
+  "class": "IFCUNITARYEQUIPMENT",
+  "predefined": "SPLITSYSTEM"
+ }
+}

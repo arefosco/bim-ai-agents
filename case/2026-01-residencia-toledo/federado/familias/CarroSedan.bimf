@@ -1,0 +1,826 @@
+{
+ "name": "Carro Sedan",
+ "category": "generic",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 1800
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 4700
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 1450
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 00 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Carro - Sedan 1800x4700x1450": {}
+ },
+ "forms": [
+  {
+   "plane": "yz",
+   "profile": [
+    [
+     "Depth*-0.500000",
+     "Height*0.206897"
+    ],
+    [
+     "Depth*0.500000",
+     "Height*0.206897"
+    ],
+    [
+     "Depth*0.500000",
+     "Height*0.441379"
+    ],
+    [
+     "Depth*0.474468",
+     "Height*0.537931"
+    ],
+    [
+     "Depth*0.319149",
+     "Height*0.551724"
+    ],
+    [
+     "Depth*-0.404255",
+     "Height*0.551724"
+    ],
+    [
+     "Depth*-0.500000",
+     "Height*0.482759"
+    ]
+   ],
+   "from": "-Width/2",
+   "to": "Width/2",
+   "material": "Lataria",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "yz",
+   "profile": [
+    [
+     "Depth*-0.489362",
+     "Height*0.524138"
+    ],
+    [
+     "Depth*0.468085",
+     "Height*0.524138"
+    ],
+    [
+     "Depth*0.319149",
+     "Height*0.662069"
+    ],
+    [
+     "Depth*0.191489",
+     "Height*0.662069"
+    ],
+    [
+     "Depth*-0.212766",
+     "Height*0.662069"
+    ],
+    [
+     "Depth*-0.393617",
+     "Height*0.662069"
+    ]
+   ],
+   "from": "-Width/2+80",
+   "to": "Width/2-80",
+   "material": "Lataria",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+130",
+      "Depth*-0.202128"
+     ],
+     "end": [
+      "Width/2-130",
+      "Depth*-0.202128"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-130",
+      "Depth*-0.202128"
+     ],
+     "end": [
+      "Width/2-130",
+      "Depth*0.212766"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-130",
+      "Depth*0.212766"
+     ],
+     "end": [
+      "-Width/2+130",
+      "Depth*0.212766"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+130",
+      "Depth*0.212766"
+     ],
+     "end": [
+      "-Width/2+130",
+      "Depth*-0.202128"
+     ]
+    }
+   ],
+   "top": [
+    {
+     "start": [
+      "-Width/2+260",
+      "Depth*-0.095745"
+     ],
+     "end": [
+      "Width/2-260",
+      "Depth*-0.095745"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-260",
+      "Depth*-0.095745"
+     ],
+     "end": [
+      "Width/2-260",
+      "Depth*0.063830"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-260",
+      "Depth*0.063830"
+     ],
+     "end": [
+      "-Width/2+260",
+      "Depth*0.063830"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+260",
+      "Depth*0.063830"
+     ],
+     "end": [
+      "-Width/2+260",
+      "Depth*-0.095745"
+     ]
+    }
+   ],
+   "from": "Height*0.662069",
+   "to": "Height*0.958621",
+   "material": "Vidro escuro",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+260",
+      "Depth*-0.095745"
+     ],
+     "end": [
+      "Width/2-260",
+      "Depth*-0.095745"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-260",
+      "Depth*-0.095745"
+     ],
+     "end": [
+      "Width/2-260",
+      "Depth*0.063830"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-260",
+      "Depth*0.063830"
+     ],
+     "end": [
+      "-Width/2+260",
+      "Depth*0.063830"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+260",
+      "Depth*0.063830"
+     ],
+     "end": [
+      "-Width/2+260",
+      "Depth*-0.095745"
+     ]
+    }
+   ],
+   "top": [
+    {
+     "start": [
+      "-Width/2+262",
+      "Depth*-0.093617"
+     ],
+     "end": [
+      "Width/2-262",
+      "Depth*-0.093617"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-262",
+      "Depth*-0.093617"
+     ],
+     "end": [
+      "Width/2-262",
+      "Depth*0.061702"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-262",
+      "Depth*0.061702"
+     ],
+     "end": [
+      "-Width/2+262",
+      "Depth*0.061702"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+262",
+      "Depth*0.061702"
+     ],
+     "end": [
+      "-Width/2+262",
+      "Depth*-0.093617"
+     ]
+    }
+   ],
+   "from": "Height*0.958621",
+   "to": "Height*1.000000",
+   "material": "Lataria",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "yz",
+   "circle": {
+    "centre": [
+     "Depth*-0.287234",
+     "Height*0.220690"
+    ],
+    "radius": "Height*0.227586"
+   },
+   "from": "-Width/2+40",
+   "to": "-Width/2+260",
+   "material": "Preto",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "yz",
+   "circle": {
+    "centre": [
+     "Depth*-0.287234",
+     "Height*0.220690"
+    ],
+    "radius": "Height*0.131034"
+   },
+   "from": "-Width/2-1",
+   "to": "-Width/2+120",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "yz",
+   "circle": {
+    "centre": [
+     "Depth*-0.287234",
+     "Height*0.220690"
+    ],
+    "radius": "Height*0.227586"
+   },
+   "from": "Width/2-260",
+   "to": "Width/2-40",
+   "material": "Preto",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "yz",
+   "circle": {
+    "centre": [
+     "Depth*-0.287234",
+     "Height*0.220690"
+    ],
+    "radius": "Height*0.131034"
+   },
+   "from": "Width/2-120",
+   "to": "Width/2+1",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "yz",
+   "circle": {
+    "centre": [
+     "Depth*0.287234",
+     "Height*0.220690"
+    ],
+    "radius": "Height*0.227586"
+   },
+   "from": "-Width/2+40",
+   "to": "-Width/2+260",
+   "material": "Preto",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "yz",
+   "circle": {
+    "centre": [
+     "Depth*0.287234",
+     "Height*0.220690"
+    ],
+    "radius": "Height*0.131034"
+   },
+   "from": "-Width/2-1",
+   "to": "-Width/2+120",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "yz",
+   "circle": {
+    "centre": [
+     "Depth*0.287234",
+     "Height*0.220690"
+    ],
+    "radius": "Height*0.227586"
+   },
+   "from": "Width/2-260",
+   "to": "Width/2-40",
+   "material": "Preto",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "yz",
+   "circle": {
+    "centre": [
+     "Depth*0.287234",
+     "Height*0.220690"
+    ],
+    "radius": "Height*0.131034"
+   },
+   "from": "Width/2-120",
+   "to": "Width/2+1",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+170",
+     "Depth*0.500000"
+    ],
+    [
+     "-Width/2+290",
+     "Depth*0.500000"
+    ],
+    [
+     "-Width/2+290",
+     "Depth*0.500426"
+    ],
+    [
+     "-Width/2+170",
+     "Depth*0.500426"
+    ]
+   ],
+   "from": "Height*0.386207",
+   "to": "Height*0.448276",
+   "material": "Glass",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+170",
+     "Depth*-0.500426"
+    ],
+    [
+     "-Width/2+290",
+     "Depth*-0.500426"
+    ],
+    [
+     "-Width/2+290",
+     "Depth*-0.500000"
+    ],
+    [
+     "-Width/2+170",
+     "Depth*-0.500000"
+    ]
+   ],
+   "from": "Height*0.413793",
+   "to": "Height*0.468966",
+   "material": "Lataria",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-290",
+     "Depth*0.500000"
+    ],
+    [
+     "Width/2-170",
+     "Depth*0.500000"
+    ],
+    [
+     "Width/2-170",
+     "Depth*0.500426"
+    ],
+    [
+     "Width/2-290",
+     "Depth*0.500426"
+    ]
+   ],
+   "from": "Height*0.386207",
+   "to": "Height*0.448276",
+   "material": "Glass",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-290",
+     "Depth*-0.500426"
+    ],
+    [
+     "Width/2-170",
+     "Depth*-0.500426"
+    ],
+    [
+     "Width/2-170",
+     "Depth*-0.500000"
+    ],
+    [
+     "Width/2-290",
+     "Depth*-0.500000"
+    ]
+   ],
+   "from": "Height*0.413793",
+   "to": "Height*0.468966",
+   "material": "Lataria",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2+250",
+     "Depth*-0.500000"
+    ],
+    [
+     "Width/2-250",
+     "Depth*-0.500000"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     "Width/2-250",
+     "Depth*-0.500000+250"
+    ],
+    "radius": 250,
+    "from": 270,
+    "to": 360
+   }
+  },
+  {
+   "line": [
+    [
+     "Width/2",
+     "Depth*-0.500000+250"
+    ],
+    [
+     "Width/2",
+     "Depth*0.500000-250"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     "Width/2-250",
+     "Depth*0.500000-250"
+    ],
+    "radius": 250,
+    "from": 0,
+    "to": 90
+   }
+  },
+  {
+   "line": [
+    [
+     "Width/2-250",
+     "Depth*0.500000"
+    ],
+    [
+     "-Width/2+250",
+     "Depth*0.500000"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     "-Width/2+250",
+     "Depth*0.500000-250"
+    ],
+    "radius": 250,
+    "from": 90,
+    "to": 180
+   }
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth*0.500000-250"
+    ],
+    [
+     "-Width/2",
+     "Depth*-0.500000+250"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     "-Width/2+250",
+     "Depth*-0.500000+250"
+    ],
+    "radius": 250,
+    "from": 180,
+    "to": 270
+   }
+  },
+  {
+   "line": [
+    [
+     "-Width/2+260",
+     "Depth*-0.095745"
+    ],
+    [
+     "Width/2-260",
+     "Depth*-0.095745"
+    ],
+    [
+     "Width/2-260",
+     "Depth*0.063830"
+    ],
+    [
+     "-Width/2+260",
+     "Depth*0.063830"
+    ],
+    [
+     "-Width/2+260",
+     "Depth*-0.095745"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+130",
+     "Depth*-0.202128"
+    ],
+    [
+     "-Width/2+260",
+     "Depth*-0.095745"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2-130",
+     "Depth*-0.202128"
+    ],
+    [
+     "Width/2-260",
+     "Depth*-0.095745"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+130",
+     "Depth*0.212766"
+    ],
+    [
+     "-Width/2+260",
+     "Depth*0.063830"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2-130",
+     "Depth*0.212766"
+    ],
+    [
+     "Width/2-260",
+     "Depth*0.063830"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+130",
+     "Depth*-0.202128"
+    ],
+    [
+     "Width/2-130",
+     "Depth*-0.202128"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+130",
+     "Depth*0.212766"
+    ],
+    [
+     "Width/2-130",
+     "Depth*0.212766"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+130",
+     "Depth*-0.202128"
+    ],
+    [
+     "-Width/2+130",
+     "Depth*0.212766"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2-130",
+     "Depth*-0.202128"
+    ],
+    [
+     "Width/2-130",
+     "Depth*0.212766"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth*0.202128"
+    ],
+    [
+     "-Width/2-110",
+     "Depth*0.191489"
+    ],
+    [
+     "-Width/2-110",
+     "Depth*0.174468"
+    ],
+    [
+     "-Width/2",
+     "Depth*0.180851"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2",
+     "Depth*0.202128"
+    ],
+    [
+     "Width/2+110",
+     "Depth*0.191489"
+    ],
+    [
+     "Width/2+110",
+     "Depth*0.174468"
+    ],
+    [
+     "Width/2",
+     "Depth*0.180851"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+110",
+     "Depth*0.500000"
+    ],
+    [
+     "-Width/2+110",
+     "Depth*0.487234"
+    ],
+    [
+     "-Width/2+420",
+     "Depth*0.487234"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2-110",
+     "Depth*0.500000"
+    ],
+    [
+     "Width/2-110",
+     "Depth*0.487234"
+    ],
+    [
+     "Width/2-420",
+     "Depth*0.487234"
+    ]
+   ]
+  }
+ ],
+ "ifc": {
+  "class": "IFCBUILDINGELEMENTPROXY",
+  "predefined": "USERDEFINED",
+  "object_type": "Veiculo - sedan"
+ }
+}

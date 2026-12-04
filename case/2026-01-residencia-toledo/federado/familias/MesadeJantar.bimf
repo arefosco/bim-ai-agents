@@ -1,0 +1,983 @@
+{
+ "name": "Mesa de Jantar",
+ "category": "furniture",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 1200
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 800
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 750
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 04 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Mesa de jantar - 4 lugares 1200x800x750": {},
+  "Mesa de jantar - 4 lugares 1000x1000x750": {
+   "Width": 1000,
+   "Depth": 1000
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height-40",
+   "to": "Height",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+60",
+      "-Depth/2+60"
+     ],
+     "end": [
+      "-Width/2+120",
+      "-Depth/2+60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+120",
+      "-Depth/2+60"
+     ],
+     "end": [
+      "-Width/2+120",
+      "-Depth/2+120"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+120",
+      "-Depth/2+120"
+     ],
+     "end": [
+      "-Width/2+60",
+      "-Depth/2+120"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+60",
+      "-Depth/2+120"
+     ],
+     "end": [
+      "-Width/2+60",
+      "-Depth/2+60"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-120",
+      "-Depth/2+60"
+     ],
+     "end": [
+      "Width/2-60",
+      "-Depth/2+60"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-60",
+      "-Depth/2+60"
+     ],
+     "end": [
+      "Width/2-60",
+      "-Depth/2+120"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-60",
+      "-Depth/2+120"
+     ],
+     "end": [
+      "Width/2-120",
+      "-Depth/2+120"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-120",
+      "-Depth/2+120"
+     ],
+     "end": [
+      "Width/2-120",
+      "-Depth/2+60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+60",
+      "Depth/2-120"
+     ],
+     "end": [
+      "-Width/2+120",
+      "Depth/2-120"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+120",
+      "Depth/2-120"
+     ],
+     "end": [
+      "-Width/2+120",
+      "Depth/2-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+120",
+      "Depth/2-60"
+     ],
+     "end": [
+      "-Width/2+60",
+      "Depth/2-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+60",
+      "Depth/2-60"
+     ],
+     "end": [
+      "-Width/2+60",
+      "Depth/2-120"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-120",
+      "Depth/2-120"
+     ],
+     "end": [
+      "Width/2-60",
+      "Depth/2-120"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-60",
+      "Depth/2-120"
+     ],
+     "end": [
+      "Width/2-60",
+      "Depth/2-60"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-60",
+      "Depth/2-60"
+     ],
+     "end": [
+      "Width/2-120",
+      "Depth/2-60"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-120",
+      "Depth/2-60"
+     ],
+     "end": [
+      "Width/2-120",
+      "Depth/2-120"
+     ]
+    }
+   ],
+   "from": 0,
+   "to": "Height-40",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-1*Width/4-225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4+225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4+225",
+     "-1*(Depth/2-100)"
+    ],
+    [
+     "-1*Width/4-225",
+     "-1*(Depth/2-100)"
+    ]
+   ],
+   "from": 410,
+   "to": 450,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-1*Width/4-225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4+225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4+225",
+     "-1*(Depth/2+310)"
+    ],
+    [
+     "-1*Width/4-225",
+     "-1*(Depth/2+310)"
+    ]
+   ],
+   "from": 450,
+   "to": 900,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-1*Width/4-215",
+      "-1*(Depth/2+340)"
+     ],
+     "end": [
+      "-1*Width/4-175",
+      "-1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4-175",
+      "-1*(Depth/2+340)"
+     ],
+     "end": [
+      "-1*Width/4-175",
+      "-1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4-175",
+      "-1*(Depth/2-100)"
+     ],
+     "end": [
+      "-1*Width/4-215",
+      "-1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4-215",
+      "-1*(Depth/2-100)"
+     ],
+     "end": [
+      "-1*Width/4-215",
+      "-1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4+175",
+      "-1*(Depth/2+340)"
+     ],
+     "end": [
+      "-1*Width/4+215",
+      "-1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4+215",
+      "-1*(Depth/2+340)"
+     ],
+     "end": [
+      "-1*Width/4+215",
+      "-1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4+215",
+      "-1*(Depth/2-100)"
+     ],
+     "end": [
+      "-1*Width/4+175",
+      "-1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4+175",
+      "-1*(Depth/2-100)"
+     ],
+     "end": [
+      "-1*Width/4+175",
+      "-1*(Depth/2+340)"
+     ]
+    }
+   ],
+   "from": 0,
+   "to": 410,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-1*Width/4-225",
+     "1*(Depth/2-100)"
+    ],
+    [
+     "-1*Width/4+225",
+     "1*(Depth/2-100)"
+    ],
+    [
+     "-1*Width/4+225",
+     "1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4-225",
+     "1*(Depth/2+350)"
+    ]
+   ],
+   "from": 410,
+   "to": 450,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-1*Width/4-225",
+     "1*(Depth/2+310)"
+    ],
+    [
+     "-1*Width/4+225",
+     "1*(Depth/2+310)"
+    ],
+    [
+     "-1*Width/4+225",
+     "1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4-225",
+     "1*(Depth/2+350)"
+    ]
+   ],
+   "from": 450,
+   "to": 900,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-1*Width/4-215",
+      "1*(Depth/2-100)"
+     ],
+     "end": [
+      "-1*Width/4-175",
+      "1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4-175",
+      "1*(Depth/2-100)"
+     ],
+     "end": [
+      "-1*Width/4-175",
+      "1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4-175",
+      "1*(Depth/2+340)"
+     ],
+     "end": [
+      "-1*Width/4-215",
+      "1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4-215",
+      "1*(Depth/2+340)"
+     ],
+     "end": [
+      "-1*Width/4-215",
+      "1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4+175",
+      "1*(Depth/2-100)"
+     ],
+     "end": [
+      "-1*Width/4+215",
+      "1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4+215",
+      "1*(Depth/2-100)"
+     ],
+     "end": [
+      "-1*Width/4+215",
+      "1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4+215",
+      "1*(Depth/2+340)"
+     ],
+     "end": [
+      "-1*Width/4+175",
+      "1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "-1*Width/4+175",
+      "1*(Depth/2+340)"
+     ],
+     "end": [
+      "-1*Width/4+175",
+      "1*(Depth/2-100)"
+     ]
+    }
+   ],
+   "from": 0,
+   "to": 410,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "1*Width/4-225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4+225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4+225",
+     "-1*(Depth/2-100)"
+    ],
+    [
+     "1*Width/4-225",
+     "-1*(Depth/2-100)"
+    ]
+   ],
+   "from": 410,
+   "to": 450,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "1*Width/4-225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4+225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4+225",
+     "-1*(Depth/2+310)"
+    ],
+    [
+     "1*Width/4-225",
+     "-1*(Depth/2+310)"
+    ]
+   ],
+   "from": 450,
+   "to": 900,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "1*Width/4-215",
+      "-1*(Depth/2+340)"
+     ],
+     "end": [
+      "1*Width/4-175",
+      "-1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4-175",
+      "-1*(Depth/2+340)"
+     ],
+     "end": [
+      "1*Width/4-175",
+      "-1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4-175",
+      "-1*(Depth/2-100)"
+     ],
+     "end": [
+      "1*Width/4-215",
+      "-1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4-215",
+      "-1*(Depth/2-100)"
+     ],
+     "end": [
+      "1*Width/4-215",
+      "-1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4+175",
+      "-1*(Depth/2+340)"
+     ],
+     "end": [
+      "1*Width/4+215",
+      "-1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4+215",
+      "-1*(Depth/2+340)"
+     ],
+     "end": [
+      "1*Width/4+215",
+      "-1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4+215",
+      "-1*(Depth/2-100)"
+     ],
+     "end": [
+      "1*Width/4+175",
+      "-1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4+175",
+      "-1*(Depth/2-100)"
+     ],
+     "end": [
+      "1*Width/4+175",
+      "-1*(Depth/2+340)"
+     ]
+    }
+   ],
+   "from": 0,
+   "to": 410,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "1*Width/4-225",
+     "1*(Depth/2-100)"
+    ],
+    [
+     "1*Width/4+225",
+     "1*(Depth/2-100)"
+    ],
+    [
+     "1*Width/4+225",
+     "1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4-225",
+     "1*(Depth/2+350)"
+    ]
+   ],
+   "from": 410,
+   "to": 450,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "1*Width/4-225",
+     "1*(Depth/2+310)"
+    ],
+    [
+     "1*Width/4+225",
+     "1*(Depth/2+310)"
+    ],
+    [
+     "1*Width/4+225",
+     "1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4-225",
+     "1*(Depth/2+350)"
+    ]
+   ],
+   "from": 450,
+   "to": 900,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "1*Width/4-215",
+      "1*(Depth/2-100)"
+     ],
+     "end": [
+      "1*Width/4-175",
+      "1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4-175",
+      "1*(Depth/2-100)"
+     ],
+     "end": [
+      "1*Width/4-175",
+      "1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4-175",
+      "1*(Depth/2+340)"
+     ],
+     "end": [
+      "1*Width/4-215",
+      "1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4-215",
+      "1*(Depth/2+340)"
+     ],
+     "end": [
+      "1*Width/4-215",
+      "1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4+175",
+      "1*(Depth/2-100)"
+     ],
+     "end": [
+      "1*Width/4+215",
+      "1*(Depth/2-100)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4+215",
+      "1*(Depth/2-100)"
+     ],
+     "end": [
+      "1*Width/4+215",
+      "1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4+215",
+      "1*(Depth/2+340)"
+     ],
+     "end": [
+      "1*Width/4+175",
+      "1*(Depth/2+340)"
+     ]
+    },
+    {
+     "start": [
+      "1*Width/4+175",
+      "1*(Depth/2+340)"
+     ],
+     "end": [
+      "1*Width/4+175",
+      "1*(Depth/2-100)"
+     ]
+    }
+   ],
+   "from": 0,
+   "to": 410,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-1*Width/4-225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4+225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4+225",
+     "-1*(Depth/2-100)"
+    ],
+    [
+     "-1*Width/4-225",
+     "-1*(Depth/2-100)"
+    ],
+    [
+     "-1*Width/4-225",
+     "-1*(Depth/2+350)"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-1*Width/4-225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4+225",
+     "-1*(Depth/2+350)"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-1*Width/4-225",
+     "1*(Depth/2-100)"
+    ],
+    [
+     "-1*Width/4+225",
+     "1*(Depth/2-100)"
+    ],
+    [
+     "-1*Width/4+225",
+     "1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4-225",
+     "1*(Depth/2+350)"
+    ],
+    [
+     "-1*Width/4-225",
+     "1*(Depth/2-100)"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-1*Width/4-225",
+     "1*(Depth/2+310)"
+    ],
+    [
+     "-1*Width/4+225",
+     "1*(Depth/2+310)"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "1*Width/4-225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4+225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4+225",
+     "-1*(Depth/2-100)"
+    ],
+    [
+     "1*Width/4-225",
+     "-1*(Depth/2-100)"
+    ],
+    [
+     "1*Width/4-225",
+     "-1*(Depth/2+350)"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "1*Width/4-225",
+     "-1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4+225",
+     "-1*(Depth/2+350)"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "1*Width/4-225",
+     "1*(Depth/2-100)"
+    ],
+    [
+     "1*Width/4+225",
+     "1*(Depth/2-100)"
+    ],
+    [
+     "1*Width/4+225",
+     "1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4-225",
+     "1*(Depth/2+350)"
+    ],
+    [
+     "1*Width/4-225",
+     "1*(Depth/2-100)"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "1*Width/4-225",
+     "1*(Depth/2+310)"
+    ],
+    [
+     "1*Width/4+225",
+     "1*(Depth/2+310)"
+    ]
+   ]
+  }
+ ]
+}

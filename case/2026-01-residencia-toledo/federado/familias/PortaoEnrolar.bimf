@@ -1,0 +1,430 @@
+{
+ "name": "Portao Enrolar",
+ "category": "door",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 5500
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 2400
+  },
+  {
+   "name": "Box Height",
+   "kind": "length",
+   "value": 350
+  },
+  {
+   "name": "Guide Width",
+   "kind": "length",
+   "value": 90
+  },
+  {
+   "name": "Guide Depth",
+   "kind": "length",
+   "value": 90
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 20 02 02 08 00 00"
+  }
+ ],
+ "types": {
+  "Portao - Enrolar 5500x2400": {
+   "Width": 5500,
+   "Height": 2400
+  },
+  "Portao - Enrolar 3000x2400": {
+   "Width": 3000,
+   "Height": 2400
+  }
+ },
+ "forms": [
+  {
+   "plane": "yz",
+   "profile": [
+    [
+     0,
+     "(Height-Box Height)*0/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*1/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*1/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*2/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*2/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*3/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*3/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*4/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*4/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*5/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*5/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*6/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*6/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*7/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*7/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*8/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*8/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*9/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*9/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*10/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*10/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*11/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*11/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*12/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*12/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*13/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*13/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*14/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*14/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*15/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*15/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*16/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*16/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*17/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*17/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*18/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*18/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*19/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*19/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*20/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*20/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*21/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*21/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*22/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*22/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*23/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*23/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*24/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*24/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*25/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*25/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*26/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*26/28"
+    ],
+    [
+     0,
+     "(Height-Box Height)*27/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*27/28"
+    ],
+    [
+     22,
+     "(Height-Box Height)*28/28"
+    ],
+    [
+     -12,
+     "(Height-Box Height)"
+    ],
+    [
+     -12,
+     0
+    ]
+   ],
+   "from": "-Width/2+Guide Width",
+   "to": "Width/2-Guide Width",
+   "material": "Metal"
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Guide Depth/2"
+    ],
+    [
+     "-Width/2+Guide Width",
+     "-Guide Depth/2"
+    ],
+    [
+     "-Width/2+Guide Width",
+     "Guide Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Guide Depth/2"
+    ]
+   ],
+   "from": 0,
+   "to": "Height",
+   "material": "Metal"
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-Guide Width",
+     "-Guide Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Guide Depth/2"
+    ],
+    [
+     "Width/2",
+     "Guide Depth/2"
+    ],
+    [
+     "Width/2-Guide Width",
+     "Guide Depth/2"
+    ]
+   ],
+   "from": 0,
+   "to": "Height",
+   "material": "Metal"
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-(min(340,Wall Thickness-10))/2"
+    ],
+    [
+     "Width/2",
+     "-(min(340,Wall Thickness-10))/2"
+    ],
+    [
+     "Width/2",
+     "(min(340,Wall Thickness-10))/2"
+    ],
+    [
+     "-Width/2",
+     "(min(340,Wall Thickness-10))/2"
+    ]
+   ],
+   "from": "(Height-Box Height)",
+   "to": "Height",
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+Guide Width",
+     "-12"
+    ],
+    [
+     "Width/2-Guide Width",
+     "-12"
+    ],
+    [
+     "Width/2-Guide Width",
+     "12"
+    ],
+    [
+     "-Width/2+Guide Width",
+     "12"
+    ]
+   ],
+   "from": 0,
+   "to": 60,
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     0
+    ],
+    [
+     "Width/2",
+     0
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Guide Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Guide Depth/2"
+    ],
+    [
+     "Width/2",
+     "Guide Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Guide Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Guide Depth/2"
+    ]
+   ]
+  }
+ ],
+ "operation": "roller"
+}

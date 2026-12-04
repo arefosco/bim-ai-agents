@@ -1,0 +1,252 @@
+{
+ "name": "Geladeira",
+ "category": "generic",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 700
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 700
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 1800
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 06 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Geladeira - 700x700x1800": {},
+  "Geladeira - 600x700x1700": {
+   "Width": 600,
+   "Height": 1700
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+30",
+     "-Depth/2+30"
+    ],
+    [
+     "Width/2-30",
+     "-Depth/2+30"
+    ],
+    [
+     "Width/2-30",
+     "Depth/2-60"
+    ],
+    [
+     "-Width/2+30",
+     "Depth/2-60"
+    ]
+   ],
+   "from": 0,
+   "to": 60,
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2-25"
+    ],
+    [
+     "-Width/2",
+     "Depth/2-25"
+    ]
+   ],
+   "from": 60,
+   "to": "Height",
+   "material": "Inox",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+4",
+     "Depth/2-25"
+    ],
+    [
+     "Width/2-4",
+     "Depth/2-25"
+    ],
+    [
+     "Width/2-4",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+4",
+     "Depth/2"
+    ]
+   ],
+   "from": 70,
+   "to": "Height*0.30",
+   "material": "Inox",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+4",
+     "Depth/2-25"
+    ],
+    [
+     "Width/2-4",
+     "Depth/2-25"
+    ],
+    [
+     "Width/2-4",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+4",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height*0.30+6",
+   "to": "Height-6",
+   "material": "Inox",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-90",
+     "Depth/2"
+    ],
+    [
+     "Width/2-70",
+     "Depth/2"
+    ],
+    [
+     "Width/2-70",
+     "Depth/2+30"
+    ],
+    [
+     "Width/2-90",
+     "Depth/2+30"
+    ]
+   ],
+   "from": "Height*0.30+60",
+   "to": "Height-140",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-90",
+     "Depth/2"
+    ],
+    [
+     "Width/2-70",
+     "Depth/2"
+    ],
+    [
+     "Width/2-70",
+     "Depth/2+30"
+    ],
+    [
+     "Width/2-90",
+     "Depth/2+30"
+    ]
+   ],
+   "from": 150,
+   "to": "Height*0.30-40",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-25"
+    ],
+    [
+     "Width/2",
+     "Depth/2-25"
+    ]
+   ]
+  },
+  {
+   "text": {
+    "at": [
+     0,
+     0
+    ],
+    "height": 140,
+    "value": "GEL",
+    "align": "center"
+   }
+  }
+ ],
+ "ifc": {
+  "class": "IFCELECTRICAPPLIANCE",
+  "predefined": "FRIDGE_FREEZER"
+ }
+}

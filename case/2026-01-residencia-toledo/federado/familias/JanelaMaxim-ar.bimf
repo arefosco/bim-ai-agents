@@ -1,0 +1,380 @@
+{
+ "name": "Janela Maxim-ar",
+ "category": "window",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 1000
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 600
+  },
+  {
+   "name": "Sill Height",
+   "kind": "length",
+   "value": 1500
+  },
+  {
+   "name": "Frame Width",
+   "kind": "length",
+   "value": 40
+  },
+  {
+   "name": "Frame Depth",
+   "kind": "length",
+   "value": 70
+  },
+  {
+   "name": "Frame Material",
+   "kind": "material",
+   "value": "Aluminio"
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 20 04 02 08 00 00"
+  }
+ ],
+ "types": {
+  "Janela - Maxim-ar 1000x600": {
+   "Width": 1000,
+   "Height": 600,
+   "Sill Height": 1500
+  },
+  "Janela - Maxim-ar 1000x550": {
+   "Width": 1000,
+   "Height": 550,
+   "Sill Height": 3000
+  },
+  "Janela - Maxim-ar 700x600": {
+   "Width": 700,
+   "Height": 600,
+   "Sill Height": 1500
+  },
+  "Janela - Maxim-ar 800x600": {
+   "Width": 800,
+   "Height": 600,
+   "Sill Height": 1500
+  }
+ },
+ "forms": [
+  {
+   "plane": "xz",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2",
+      0
+     ],
+     "end": [
+      "Width/2",
+      0
+     ]
+    },
+    {
+     "start": [
+      "Width/2",
+      0
+     ],
+     "end": [
+      "Width/2",
+      "Height"
+     ]
+    },
+    {
+     "start": [
+      "Width/2",
+      "Height"
+     ],
+     "end": [
+      "-Width/2",
+      "Height"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2",
+      "Height"
+     ],
+     "end": [
+      "-Width/2",
+      0
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame Width",
+      "Frame Width"
+     ],
+     "end": [
+      "Width/2-Frame Width",
+      "Frame Width"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-Frame Width",
+      "Frame Width"
+     ],
+     "end": [
+      "Width/2-Frame Width",
+      "Height-Frame Width"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-Frame Width",
+      "Height-Frame Width"
+     ],
+     "end": [
+      "-Width/2+Frame Width",
+      "Height-Frame Width"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame Width",
+      "Height-Frame Width"
+     ],
+     "end": [
+      "-Width/2+Frame Width",
+      "Frame Width"
+     ]
+    }
+   ],
+   "from": "-Wall Thickness/2+20",
+   "to": "-Wall Thickness/2+20+Frame Depth",
+   "material": "Frame Material"
+  },
+  {
+   "plane": "xz",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+Frame Width",
+      "Frame Width"
+     ],
+     "end": [
+      "Width/2-Frame Width",
+      "Frame Width"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-Frame Width",
+      "Frame Width"
+     ],
+     "end": [
+      "Width/2-Frame Width",
+      "Height-Frame Width"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-Frame Width",
+      "Height-Frame Width"
+     ],
+     "end": [
+      "-Width/2+Frame Width",
+      "Height-Frame Width"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame Width",
+      "Height-Frame Width"
+     ],
+     "end": [
+      "-Width/2+Frame Width",
+      "Frame Width"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame Width+30",
+      "Frame Width+30"
+     ],
+     "end": [
+      "Width/2-Frame Width-30",
+      "Frame Width+30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-Frame Width-30",
+      "Frame Width+30"
+     ],
+     "end": [
+      "Width/2-Frame Width-30",
+      "Height-Frame Width-30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-Frame Width-30",
+      "Height-Frame Width-30"
+     ],
+     "end": [
+      "-Width/2+Frame Width+30",
+      "Height-Frame Width-30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame Width+30",
+      "Height-Frame Width-30"
+     ],
+     "end": [
+      "-Width/2+Frame Width+30",
+      "Frame Width+30"
+     ]
+    }
+   ],
+   "from": "-Wall Thickness/2+30",
+   "to": "-Wall Thickness/2+30+35",
+   "material": "Frame Material"
+  },
+  {
+   "plane": "xz",
+   "profile": [
+    [
+     "-Width/2+Frame Width+30",
+     "Frame Width+30"
+    ],
+    [
+     "Width/2-Frame Width-30",
+     "Frame Width+30"
+    ],
+    [
+     "Width/2-Frame Width-30",
+     "Height-Frame Width-30"
+    ],
+    [
+     "-Width/2+Frame Width+30",
+     "Height-Frame Width-30"
+    ]
+   ],
+   "from": "-Wall Thickness/2+44",
+   "to": "-Wall Thickness/2+48",
+   "material": "Glass"
+  },
+  {
+   "plane": "xz",
+   "profile": [
+    [
+     "-Width/2-20",
+     "-30"
+    ],
+    [
+     "Width/2+20",
+     "-30"
+    ],
+    [
+     "Width/2+20",
+     0
+    ],
+    [
+     "-Width/2-20",
+     0
+    ]
+   ],
+   "from": "-Wall Thickness/2+30",
+   "to": "Wall Thickness/2+30",
+   "material": "Frame Material"
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-30",
+     "-Wall Thickness/2+30"
+    ],
+    [
+     "30",
+     "-Wall Thickness/2+30"
+    ],
+    [
+     "30",
+     "-Wall Thickness/2+55"
+    ],
+    [
+     "-30",
+     "-Wall Thickness/2+55"
+    ]
+   ],
+   "from": "Height-Frame Width-130",
+   "to": "Height-Frame Width-100",
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Wall Thickness/2+36"
+    ],
+    [
+     "Width/2",
+     "-Wall Thickness/2+36"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Wall Thickness/2+44"
+    ],
+    [
+     "Width/2",
+     "-Wall Thickness/2+44"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+Frame Width",
+     "Wall Thickness/2"
+    ],
+    [
+     "-Width/2+Frame Width",
+     "Wall Thickness/2+160"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2-Frame Width",
+     "Wall Thickness/2"
+    ],
+    [
+     "Width/2-Frame Width",
+     "Wall Thickness/2+160"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+Frame Width",
+     "Wall Thickness/2+160"
+    ],
+    [
+     "Width/2-Frame Width",
+     "Wall Thickness/2+160"
+    ]
+   ]
+  }
+ ],
+ "operation": "swing"
+}

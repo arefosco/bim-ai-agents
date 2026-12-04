@@ -1,0 +1,338 @@
+{
+ "name": "Mesa de Centro",
+ "category": "furniture",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 600
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 600
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 400
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 04 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Mesa de centro - 600x600x400": {},
+  "Mesa de centro - 900x500x400": {
+   "Width": 900,
+   "Depth": 500
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height-30",
+   "to": "Height",
+   "material": "Glass",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2-5",
+     "-Depth/2-5"
+    ],
+    [
+     "Width/2+5",
+     "-Depth/2-5"
+    ],
+    [
+     "Width/2+5",
+     "Depth/2+5"
+    ],
+    [
+     "-Width/2-5",
+     "Depth/2+5"
+    ]
+   ],
+   "from": "Height-50",
+   "to": "Height-30",
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+30",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "-Width/2+70",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+70",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "-Width/2+70",
+      "-Depth/2+70"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+70",
+      "-Depth/2+70"
+     ],
+     "end": [
+      "-Width/2+30",
+      "-Depth/2+70"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+30",
+      "-Depth/2+70"
+     ],
+     "end": [
+      "-Width/2+30",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-70",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "Width/2-30",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "Width/2-30",
+      "-Depth/2+70"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "-Depth/2+70"
+     ],
+     "end": [
+      "Width/2-70",
+      "-Depth/2+70"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-70",
+      "-Depth/2+70"
+     ],
+     "end": [
+      "Width/2-70",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+30",
+      "Depth/2-70"
+     ],
+     "end": [
+      "-Width/2+70",
+      "Depth/2-70"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+70",
+      "Depth/2-70"
+     ],
+     "end": [
+      "-Width/2+70",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+70",
+      "Depth/2-30"
+     ],
+     "end": [
+      "-Width/2+30",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+30",
+      "Depth/2-30"
+     ],
+     "end": [
+      "-Width/2+30",
+      "Depth/2-70"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-70",
+      "Depth/2-70"
+     ],
+     "end": [
+      "Width/2-30",
+      "Depth/2-70"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "Depth/2-70"
+     ],
+     "end": [
+      "Width/2-30",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "Depth/2-30"
+     ],
+     "end": [
+      "Width/2-70",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-70",
+      "Depth/2-30"
+     ],
+     "end": [
+      "Width/2-70",
+      "Depth/2-70"
+     ]
+    }
+   ],
+   "from": 0,
+   "to": "Height-50",
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+60",
+     "-Depth/2+60"
+    ],
+    [
+     "Width/2-60",
+     "-Depth/2+60"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2-60"
+    ],
+    [
+     "-Width/2+60",
+     "Depth/2-60"
+    ]
+   ],
+   "from": 120,
+   "to": 140,
+   "material": "Timber",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+40",
+     "-Depth/2+40"
+    ],
+    [
+     "Width/2-40",
+     "-Depth/2+40"
+    ],
+    [
+     "Width/2-40",
+     "Depth/2-40"
+    ],
+    [
+     "-Width/2+40",
+     "Depth/2-40"
+    ],
+    [
+     "-Width/2+40",
+     "-Depth/2+40"
+    ]
+   ]
+  }
+ ]
+}

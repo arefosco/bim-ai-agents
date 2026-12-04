@@ -1,0 +1,366 @@
+{
+ "name": "Guarda-roupa",
+ "category": "casework",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 1500
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 500
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 2200
+  },
+  {
+   "name": "Portas",
+   "kind": "integer",
+   "value": 2
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 04 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Guarda-roupa - 1500x500x2200": {
+   "Width": 1500,
+   "Depth": 500,
+   "Height": 2200,
+   "Portas": 2
+  },
+  "Guarda-roupa - 1600x500x2200": {
+   "Width": 1600,
+   "Depth": 500,
+   "Height": 2200,
+   "Portas": 3
+  },
+  "Guarda-roupa - 1600x600x2400": {
+   "Width": 1600,
+   "Depth": 600,
+   "Height": 2400,
+   "Portas": 3
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+20",
+     "-Depth/2+20"
+    ],
+    [
+     "Width/2-20",
+     "-Depth/2+20"
+    ],
+    [
+     "Width/2-20",
+     "Depth/2-40"
+    ],
+    [
+     "-Width/2+20",
+     "Depth/2-40"
+    ]
+   ],
+   "from": 0,
+   "to": 80,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2",
+     "Depth/2-18"
+    ]
+   ],
+   "from": 80,
+   "to": "Height",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+(0)*Width/Portas+1.5",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+1*Width/Portas-1.5",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+1*Width/Portas-1.5",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+(0)*Width/Portas+1.5",
+     "Depth/2"
+    ]
+   ],
+   "from": 85,
+   "to": "Height-5",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+(1)*Width/Portas+1.5",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+2*Width/Portas-1.5",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+2*Width/Portas-1.5",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+(1)*Width/Portas+1.5",
+     "Depth/2"
+    ]
+   ],
+   "from": 85,
+   "to": "Height-5",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+(2)*Width/Portas+1.5",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+3*Width/Portas-1.5",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+3*Width/Portas-1.5",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+(2)*Width/Portas+1.5",
+     "Depth/2"
+    ]
+   ],
+   "from": 85,
+   "to": "Height-5",
+   "material": "Timber",
+   "visible": "Portas>=3",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+1*Width/Portas-45",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+1*Width/Portas-35",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+1*Width/Portas-35",
+     "Depth/2+22"
+    ],
+    [
+     "-Width/2+1*Width/Portas-45",
+     "Depth/2+22"
+    ]
+   ],
+   "from": "Height/2-200",
+   "to": "Height/2+200",
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+1*Width/Portas+35",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+1*Width/Portas+45",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+1*Width/Portas+45",
+     "Depth/2+22"
+    ],
+    [
+     "-Width/2+1*Width/Portas+35",
+     "Depth/2+22"
+    ]
+   ],
+   "from": "Height/2-200",
+   "to": "Height/2+200",
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+2*Width/Portas-45",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+2*Width/Portas-35",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+2*Width/Portas-35",
+     "Depth/2+22"
+    ],
+    [
+     "-Width/2+2*Width/Portas-45",
+     "Depth/2+22"
+    ]
+   ],
+   "from": "Height/2-200",
+   "to": "Height/2+200",
+   "material": "Metal",
+   "visible": "Portas>=3",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+2*Width/Portas+35",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+2*Width/Portas+45",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+2*Width/Portas+45",
+     "Depth/2+22"
+    ],
+    [
+     "-Width/2+2*Width/Portas+35",
+     "Depth/2+22"
+    ]
+   ],
+   "from": "Height/2-200",
+   "to": "Height/2+200",
+   "material": "Metal",
+   "visible": "Portas>=3",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-18"
+    ],
+    [
+     "Width/2",
+     "Depth/2-18"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+Width/Portas",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+Width/Portas",
+     "Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+2*Width/Portas",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+2*Width/Portas",
+     "Depth/2"
+    ]
+   ],
+   "visible": "Portas>=3"
+  }
+ ]
+}

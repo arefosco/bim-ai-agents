@@ -1,0 +1,417 @@
+{
+ "name": "Poltrona",
+ "category": "furniture",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 800
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 700
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 800
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 04 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Poltrona - 800x700x800": {},
+  "Poltrona - 850x850x850": {
+   "Width": 850,
+   "Depth": 850,
+   "Height": 850
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+60",
+      "-Depth/2+60"
+     ],
+     "end": [
+      "-Width/2+110",
+      "-Depth/2+60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+110",
+      "-Depth/2+60"
+     ],
+     "end": [
+      "-Width/2+110",
+      "-Depth/2+110"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+110",
+      "-Depth/2+110"
+     ],
+     "end": [
+      "-Width/2+60",
+      "-Depth/2+110"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+60",
+      "-Depth/2+110"
+     ],
+     "end": [
+      "-Width/2+60",
+      "-Depth/2+60"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-110",
+      "-Depth/2+60"
+     ],
+     "end": [
+      "Width/2-60",
+      "-Depth/2+60"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-60",
+      "-Depth/2+60"
+     ],
+     "end": [
+      "Width/2-60",
+      "-Depth/2+110"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-60",
+      "-Depth/2+110"
+     ],
+     "end": [
+      "Width/2-110",
+      "-Depth/2+110"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-110",
+      "-Depth/2+110"
+     ],
+     "end": [
+      "Width/2-110",
+      "-Depth/2+60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+60",
+      "Depth/2-110"
+     ],
+     "end": [
+      "-Width/2+110",
+      "Depth/2-110"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+110",
+      "Depth/2-110"
+     ],
+     "end": [
+      "-Width/2+110",
+      "Depth/2-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+110",
+      "Depth/2-60"
+     ],
+     "end": [
+      "-Width/2+60",
+      "Depth/2-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+60",
+      "Depth/2-60"
+     ],
+     "end": [
+      "-Width/2+60",
+      "Depth/2-110"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-110",
+      "Depth/2-110"
+     ],
+     "end": [
+      "Width/2-60",
+      "Depth/2-110"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-60",
+      "Depth/2-110"
+     ],
+     "end": [
+      "Width/2-60",
+      "Depth/2-60"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-60",
+      "Depth/2-60"
+     ],
+     "end": [
+      "Width/2-110",
+      "Depth/2-60"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-110",
+      "Depth/2-60"
+     ],
+     "end": [
+      "Width/2-110",
+      "Depth/2-110"
+     ]
+    }
+   ],
+   "from": 0,
+   "to": 130,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": 130,
+   "to": 330,
+   "material": "Fabric",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+180"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2+180"
+    ]
+   ],
+   "from": 330,
+   "to": "Height",
+   "material": "Fabric",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2+180"
+    ],
+    [
+     "-Width/2+130",
+     "-Depth/2+180"
+    ],
+    [
+     "-Width/2+130",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": 330,
+   "to": 620,
+   "material": "Fabric",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-130",
+     "-Depth/2+180"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+180"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "Width/2-130",
+     "Depth/2"
+    ]
+   ],
+   "from": 330,
+   "to": 620,
+   "material": "Fabric",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+130",
+     "-Depth/2+180"
+    ],
+    [
+     "Width/2-130",
+     "-Depth/2+180"
+    ],
+    [
+     "Width/2-130",
+     "Depth/2-10"
+    ],
+    [
+     "-Width/2+130",
+     "Depth/2-10"
+    ]
+   ],
+   "from": 330,
+   "to": 430,
+   "material": "Fabric",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+130",
+     "-Depth/2+180"
+    ],
+    [
+     "Width/2-130",
+     "-Depth/2+180"
+    ],
+    [
+     "Width/2-130",
+     "Depth/2-10"
+    ],
+    [
+     "-Width/2+130",
+     "Depth/2-10"
+    ],
+    [
+     "-Width/2+130",
+     "-Depth/2+180"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+130",
+     "-Depth/2+180"
+    ],
+    [
+     "-Width/2+130",
+     "Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2-130",
+     "-Depth/2+180"
+    ],
+    [
+     "Width/2-130",
+     "Depth/2"
+    ]
+   ]
+  }
+ ]
+}

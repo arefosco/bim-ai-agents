@@ -1,0 +1,660 @@
+{
+ "name": "Fogao",
+ "category": "generic",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 550
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 600
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 900
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 06 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Fogao - 4 bocas 550x600x900": {},
+  "Fogao - 4 bocas 500x600x900": {
+   "Width": 500
+  },
+  "Fogao - 4 bocas 760x650x900": {
+   "Width": 760,
+   "Depth": 650
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+30",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "-Width/2+80",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+80",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "-Width/2+80",
+      "-Depth/2+80"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+80",
+      "-Depth/2+80"
+     ],
+     "end": [
+      "-Width/2+30",
+      "-Depth/2+80"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+30",
+      "-Depth/2+80"
+     ],
+     "end": [
+      "-Width/2+30",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-80",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "Width/2-30",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "Width/2-30",
+      "-Depth/2+80"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "-Depth/2+80"
+     ],
+     "end": [
+      "Width/2-80",
+      "-Depth/2+80"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-80",
+      "-Depth/2+80"
+     ],
+     "end": [
+      "Width/2-80",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+30",
+      "Depth/2-80"
+     ],
+     "end": [
+      "-Width/2+80",
+      "Depth/2-80"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+80",
+      "Depth/2-80"
+     ],
+     "end": [
+      "-Width/2+80",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+80",
+      "Depth/2-30"
+     ],
+     "end": [
+      "-Width/2+30",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+30",
+      "Depth/2-30"
+     ],
+     "end": [
+      "-Width/2+30",
+      "Depth/2-80"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-80",
+      "Depth/2-80"
+     ],
+     "end": [
+      "Width/2-30",
+      "Depth/2-80"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "Depth/2-80"
+     ],
+     "end": [
+      "Width/2-30",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "Depth/2-30"
+     ],
+     "end": [
+      "Width/2-80",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-80",
+      "Depth/2-30"
+     ],
+     "end": [
+      "Width/2-80",
+      "Depth/2-80"
+     ]
+    }
+   ],
+   "from": 0,
+   "to": 60,
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": 60,
+   "to": "Height-20",
+   "material": "Esmalte branco",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+5",
+     "-Depth/2+5"
+    ],
+    [
+     "Width/2-5",
+     "-Depth/2+5"
+    ],
+    [
+     "Width/2-5",
+     "Depth/2-5"
+    ],
+    [
+     "-Width/2+5",
+     "Depth/2-5"
+    ]
+   ],
+   "from": "Height-20",
+   "to": "Height-8",
+   "material": "Inox",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+60"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2+60"
+    ]
+   ],
+   "from": "Height-8",
+   "to": "Height+110",
+   "material": "Esmalte branco",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+60",
+     "Depth/2"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2+10"
+    ],
+    [
+     "-Width/2+60",
+     "Depth/2+10"
+    ]
+   ],
+   "from": 110,
+   "to": 560,
+   "material": "Glass",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+60",
+     "Depth/2+10"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2+10"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2+40"
+    ],
+    [
+     "-Width/2+60",
+     "Depth/2+40"
+    ]
+   ],
+   "from": 600,
+   "to": 625,
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+60",
+     "Depth/2"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2+8"
+    ],
+    [
+     "-Width/2+60",
+     "Depth/2+8"
+    ]
+   ],
+   "from": 640,
+   "to": 770,
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     "-1*Width/4",
+     "-1*Depth/4"
+    ],
+    "radius": 45
+   },
+   "from": "Height-8",
+   "to": "Height+8",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     "-1*Width/4",
+     "-1*Depth/4"
+    ],
+    "radius": 25
+   },
+   "from": "Height+8",
+   "to": "Height+30",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     "1*Width/4",
+     "-1*Depth/4"
+    ],
+    "radius": 45
+   },
+   "from": "Height-8",
+   "to": "Height+8",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     "1*Width/4",
+     "-1*Depth/4"
+    ],
+    "radius": 25
+   },
+   "from": "Height+8",
+   "to": "Height+30",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     "-1*Width/4",
+     "1*Depth/4"
+    ],
+    "radius": 35
+   },
+   "from": "Height-8",
+   "to": "Height+8",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     "-1*Width/4",
+     "1*Depth/4"
+    ],
+    "radius": 15
+   },
+   "from": "Height+8",
+   "to": "Height+30",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     "1*Width/4",
+     "1*Depth/4"
+    ],
+    "radius": 35
+   },
+   "from": "Height-8",
+   "to": "Height+8",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     "1*Width/4",
+     "1*Depth/4"
+    ],
+    "radius": 15
+   },
+   "from": "Height+8",
+   "to": "Height+30",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-70"
+    ],
+    [
+     "Width/2",
+     "Depth/2-70"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     "-1*Width/4",
+     "-1*Depth/4-40"
+    ],
+    "radius": 45,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "-1*Width/4",
+     "-1*Depth/4-40"
+    ],
+    "radius": 25,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "1*Width/4",
+     "-1*Depth/4-40"
+    ],
+    "radius": 45,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "1*Width/4",
+     "-1*Depth/4-40"
+    ],
+    "radius": 25,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "-1*Width/4",
+     "1*Depth/4-40"
+    ],
+    "radius": 35,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "-1*Width/4",
+     "1*Depth/4-40"
+    ],
+    "radius": 15,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "1*Width/4",
+     "1*Depth/4-40"
+    ],
+    "radius": 35,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "1*Width/4",
+     "1*Depth/4-40"
+    ],
+    "radius": 15,
+    "from": 0,
+    "to": 360
+   }
+  }
+ ],
+ "ifc": {
+  "class": "IFCELECTRICAPPLIANCE",
+  "predefined": "USERDEFINED",
+  "object_type": "Fogao a gas 4 bocas"
+ },
+ "connectors": [
+  {
+   "kind": "pipe",
+   "name": "Gas",
+   "domain": "gas",
+   "flow": "in",
+   "at": [
+    "Width/2",
+    "-Depth/2+80",
+    450
+   ],
+   "direction": [
+    1,
+    0,
+    0
+   ],
+   "size": 15
+  }
+ ]
+}

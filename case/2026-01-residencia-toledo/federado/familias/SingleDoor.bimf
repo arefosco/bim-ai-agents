@@ -1,0 +1,385 @@
+{
+ "category": "door",
+ "forms": [
+  {
+   "from": "0",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "-Wall Thickness / 2"
+     ],
+     "start": [
+      "-Width / 2",
+      "-Wall Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "Wall Thickness / 2"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "-Wall Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2",
+      "Wall Thickness / 2"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "Wall Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2",
+      "-Wall Thickness / 2"
+     ],
+     "start": [
+      "-Width / 2",
+      "Wall Thickness / 2"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width"
+  },
+  {
+   "from": "0",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "Width / 2",
+      "-Wall Thickness / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "-Wall Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2",
+      "Wall Thickness / 2"
+     ],
+     "start": [
+      "Width / 2",
+      "-Wall Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "Wall Thickness / 2"
+     ],
+     "start": [
+      "Width / 2",
+      "Wall Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "-Wall Thickness / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "Wall Thickness / 2"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width"
+  },
+  {
+   "from": "Height - Frame Width",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "Width / 2",
+      "-Wall Thickness / 2"
+     ],
+     "start": [
+      "-Width / 2",
+      "-Wall Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2",
+      "Wall Thickness / 2"
+     ],
+     "start": [
+      "Width / 2",
+      "-Wall Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2",
+      "Wall Thickness / 2"
+     ],
+     "start": [
+      "Width / 2",
+      "Wall Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2",
+      "-Wall Thickness / 2"
+     ],
+     "start": [
+      "-Width / 2",
+      "Wall Thickness / 2"
+     ]
+    }
+   ],
+   "to": "Height"
+  },
+  {
+   "from": "0",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Leaf Material",
+   "sketch": [
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "-Leaf Thickness / 2"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "-Leaf Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "Leaf Thickness / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "-Leaf Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "Leaf Thickness / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "Leaf Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "-Leaf Thickness / 2"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "Leaf Thickness / 2"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width"
+  },
+  {
+   "from": "1000",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Metal",
+   "sketch": [
+    {
+     "end": [
+      "Width / 2 - Frame Width - 40",
+      "Leaf Thickness / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width - 120",
+      "Leaf Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width - 40",
+      "Leaf Thickness / 2 + 55"
+     ],
+     "start": [
+      "Width / 2 - Frame Width - 40",
+      "Leaf Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width - 120",
+      "Leaf Thickness / 2 + 55"
+     ],
+     "start": [
+      "Width / 2 - Frame Width - 40",
+      "Leaf Thickness / 2 + 55"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width - 120",
+      "Leaf Thickness / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width - 120",
+      "Leaf Thickness / 2 + 55"
+     ]
+    }
+   ],
+   "to": "1030"
+  },
+  {
+   "from": "1000",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Metal",
+   "sketch": [
+    {
+     "end": [
+      "Width / 2 - Frame Width - 40",
+      "-Leaf Thickness / 2 - 55"
+     ],
+     "start": [
+      "Width / 2 - Frame Width - 120",
+      "-Leaf Thickness / 2 - 55"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width - 40",
+      "-Leaf Thickness / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width - 40",
+      "-Leaf Thickness / 2 - 55"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width - 120",
+      "-Leaf Thickness / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width - 40",
+      "-Leaf Thickness / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width - 120",
+      "-Leaf Thickness / 2 - 55"
+     ],
+     "start": [
+      "Width / 2 - Frame Width - 120",
+      "-Leaf Thickness / 2"
+     ]
+    }
+   ],
+   "to": "1030"
+  }
+ ],
+ "operation": "swing",
+ "parameters": [
+  {
+   "kind": "length",
+   "name": "Width",
+   "value": 900.0
+  },
+  {
+   "kind": "length",
+   "name": "Height",
+   "value": 2100.0
+  },
+  {
+   "kind": "length",
+   "name": "Frame Width",
+   "value": 50.0
+  },
+  {
+   "kind": "length",
+   "name": "Leaf Thickness",
+   "value": 40.0
+  },
+  {
+   "kind": "material",
+   "name": "Frame Material",
+   "value": "Timber"
+  },
+  {
+   "kind": "material",
+   "name": "Leaf Material",
+   "value": "Timber"
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 20 02 02 04 00 00"
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width / 2 + Frame Width",
+     "Wall Thickness / 2"
+    ],
+    [
+     "-Width / 2 + Frame Width",
+     "Wall Thickness / 2 + Width - 2 * Frame Width"
+    ]
+   ],
+   "subcategory": "Opening"
+  },
+  {
+   "arc": {
+    "centre": [
+     "-Width / 2 + Frame Width",
+     "Wall Thickness / 2"
+    ],
+    "from": 0.0,
+    "radius": "Width - 2 * Frame Width",
+    "to": 90.0
+   },
+   "subcategory": "Opening"
+  }
+ ],
+ "types": {
+  "Porta - Madeira 700x2100": {
+   "Height": 2100,
+   "Width": 700
+  },
+  "Porta - Madeira 800x2100": {
+   "Height": 2100,
+   "Width": 800
+  },
+  "Porta - Madeira 900x2100": {
+   "Height": 2100,
+   "Width": 900
+  }
+ },
+ "name": "Single Door"
+}

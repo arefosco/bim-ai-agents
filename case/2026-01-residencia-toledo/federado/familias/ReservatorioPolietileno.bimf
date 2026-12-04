@@ -1,0 +1,435 @@
+{
+ "name": "Reservatorio Polietileno",
+ "category": "generic",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 1220
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 1220
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 1040
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 36 12 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Reservatorio - Polietileno 1000 L 1220x1220x1040": {}
+ },
+ "forms": [
+  {
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2"
+   },
+   "sketch": [
+    {
+     "start": [
+      0,
+      0
+     ],
+     "end": [
+      "Width/2*0.84",
+      0
+     ]
+    },
+    {
+     "start": [
+      "Width/2*0.84",
+      0
+     ],
+     "end": [
+      "Width/2",
+      "Height-140"
+     ]
+    },
+    {
+     "start": [
+      "Width/2",
+      "Height-140"
+     ],
+     "end": [
+      0,
+      "Height-140"
+     ]
+    },
+    {
+     "start": [
+      0,
+      "Height-140"
+     ],
+     "end": [
+      0,
+      0
+     ]
+    },
+    {
+     "start": [
+      0,
+      0
+     ],
+     "end": [
+      0,
+      1000
+     ],
+     "axis": true
+    }
+   ],
+   "from": 0,
+   "to": 360,
+   "material": "Polietileno azul",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2"
+   },
+   "sketch": [
+    {
+     "start": [
+      0,
+      "Height-140"
+     ],
+     "end": [
+      "Width/2-15",
+      "Height-140"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-15",
+      "Height-140"
+     ],
+     "end": [
+      "Width/2-60",
+      "Height-95"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-60",
+      "Height-95"
+     ],
+     "end": [
+      220,
+      "Height-30"
+     ]
+    },
+    {
+     "start": [
+      220,
+      "Height-30"
+     ],
+     "end": [
+      160,
+      "Height"
+     ]
+    },
+    {
+     "start": [
+      160,
+      "Height"
+     ],
+     "end": [
+      0,
+      "Height"
+     ]
+    },
+    {
+     "start": [
+      0,
+      "Height"
+     ],
+     "end": [
+      0,
+      "Height-140"
+     ]
+    },
+    {
+     "start": [
+      0,
+      0
+     ],
+     "end": [
+      0,
+      1000
+     ],
+     "axis": true
+    }
+   ],
+   "from": 0,
+   "to": 360,
+   "material": "Polietileno azul",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2"
+   },
+   "sketch": [
+    {
+     "start": [
+      "Width/2*0.84+((Height-140)*0.25)*(Width/2-Width/2*0.84)/(Height-140)",
+      "Height*0.22"
+     ],
+     "end": [
+      "(Width/2*0.84+(Height-140)*0.25*((Width/2)-(Width/2*0.84))/(Height-140))+14",
+      "Height*0.22"
+     ]
+    },
+    {
+     "start": [
+      "(Width/2*0.84+(Height-140)*0.25*((Width/2)-(Width/2*0.84))/(Height-140))+14",
+      "Height*0.22"
+     ],
+     "end": [
+      "(Width/2*0.84+(Height-140)*0.25*((Width/2)-(Width/2*0.84))/(Height-140))+14",
+      "Height*0.22+26"
+     ]
+    },
+    {
+     "start": [
+      "(Width/2*0.84+(Height-140)*0.25*((Width/2)-(Width/2*0.84))/(Height-140))+14",
+      "Height*0.22+26"
+     ],
+     "end": [
+      "Width/2*0.84+((Height-140)*0.25)*(Width/2-Width/2*0.84)/(Height-140)",
+      "Height*0.22+26"
+     ]
+    },
+    {
+     "start": [
+      "Width/2*0.84+((Height-140)*0.25)*(Width/2-Width/2*0.84)/(Height-140)",
+      "Height*0.22+26"
+     ],
+     "end": [
+      "Width/2*0.84+((Height-140)*0.25)*(Width/2-Width/2*0.84)/(Height-140)",
+      "Height*0.22"
+     ]
+    },
+    {
+     "start": [
+      0,
+      0
+     ],
+     "end": [
+      0,
+      1000
+     ],
+     "axis": true
+    }
+   ],
+   "from": 0,
+   "to": 360,
+   "material": "Polietileno azul",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2"
+   },
+   "sketch": [
+    {
+     "start": [
+      "Width/2*0.84+((Height-140)*0.6)*(Width/2-Width/2*0.84)/(Height-140)",
+      "Height*0.56"
+     ],
+     "end": [
+      "(Width/2*0.84+(Height-140)*0.6*((Width/2)-(Width/2*0.84))/(Height-140))+14",
+      "Height*0.56"
+     ]
+    },
+    {
+     "start": [
+      "(Width/2*0.84+(Height-140)*0.6*((Width/2)-(Width/2*0.84))/(Height-140))+14",
+      "Height*0.56"
+     ],
+     "end": [
+      "(Width/2*0.84+(Height-140)*0.6*((Width/2)-(Width/2*0.84))/(Height-140))+14",
+      "Height*0.56+26"
+     ]
+    },
+    {
+     "start": [
+      "(Width/2*0.84+(Height-140)*0.6*((Width/2)-(Width/2*0.84))/(Height-140))+14",
+      "Height*0.56+26"
+     ],
+     "end": [
+      "Width/2*0.84+((Height-140)*0.6)*(Width/2-Width/2*0.84)/(Height-140)",
+      "Height*0.56+26"
+     ]
+    },
+    {
+     "start": [
+      "Width/2*0.84+((Height-140)*0.6)*(Width/2-Width/2*0.84)/(Height-140)",
+      "Height*0.56+26"
+     ],
+     "end": [
+      "Width/2*0.84+((Height-140)*0.6)*(Width/2-Width/2*0.84)/(Height-140)",
+      "Height*0.56"
+     ]
+    },
+    {
+     "start": [
+      0,
+      0
+     ],
+     "end": [
+      0,
+      1000
+     ],
+     "axis": true
+    }
+   ],
+   "from": 0,
+   "to": 360,
+   "material": "Polietileno azul",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "yz",
+   "circle": {
+    "centre": [
+     0,
+     110
+    ],
+    "radius": 30
+   },
+   "from": "Width/2*0.86",
+   "to": "Width/2*0.86+110",
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     0,
+     0
+    ],
+    "radius": 90
+   },
+   "from": "Height-6",
+   "to": "Height+24",
+   "material": "Polietileno azul",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "arc": {
+    "centre": [
+     0,
+     0
+    ],
+    "radius": "Width/2",
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     0,
+     0
+    ],
+    "radius": "Width/2*0.84",
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     0,
+     0
+    ],
+    "radius": "Width/2-60",
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     0,
+     0
+    ],
+    "radius": 90,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "line": [
+    [
+     "Width/2*0.86",
+     0
+    ],
+    [
+     "Width/2*0.86+110",
+     0
+    ]
+   ]
+  },
+  {
+   "text": {
+    "at": [
+     0,
+     "-Width/4"
+    ],
+    "height": 120,
+    "value": "1000 L",
+    "align": "center"
+   }
+  }
+ ],
+ "ifc": {
+  "class": "IFCTANK",
+  "predefined": "STORAGE"
+ },
+ "connectors": [
+  {
+   "kind": "pipe",
+   "name": "Saida",
+   "domain": "cold",
+   "flow": "out",
+   "at": [
+    "Width/2*0.86+110",
+    0,
+    110
+   ],
+   "direction": [
+    1,
+    0,
+    0
+   ],
+   "size": 32
+  }
+ ]
+}

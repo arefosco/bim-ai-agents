@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "bimcraft": { "command": "bimcraft-cli", "args": ["mcp"] }
+  }
+}

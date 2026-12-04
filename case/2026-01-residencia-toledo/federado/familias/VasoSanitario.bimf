@@ -1,0 +1,520 @@
+{
+ "name": "Vaso Sanitario",
+ "category": "plumbing",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 360
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 700
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 830
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 38 16 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Vaso sanitario - Caixa acoplada 360x700x830": {},
+  "Vaso sanitario - Caixa acoplada 380x720x830": {
+   "Width": 380,
+   "Depth": 720
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-(Width/2-90)",
+      "-Depth/2+260"
+     ],
+     "end": [
+      "Width/2-90",
+      "-Depth/2+260"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-90",
+      "-Depth/2+260"
+     ],
+     "end": [
+      "Width/2-90",
+      "(Depth/2-90)-(Width/2-90)"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-90",
+      "(Depth/2-90)-(Width/2-90)"
+     ],
+     "end": [
+      "-(Width/2-90)",
+      "(Depth/2-90)-(Width/2-90)"
+     ],
+     "turn": 180
+    },
+    {
+     "start": [
+      "-(Width/2-90)",
+      "(Depth/2-90)-(Width/2-90)"
+     ],
+     "end": [
+      "-(Width/2-90)",
+      "-Depth/2+260"
+     ]
+    }
+   ],
+   "top": [
+    {
+     "start": [
+      "-(Width/2)",
+      "-Depth/2+190"
+     ],
+     "end": [
+      "Width/2",
+      "-Depth/2+190"
+     ]
+    },
+    {
+     "start": [
+      "Width/2",
+      "-Depth/2+190"
+     ],
+     "end": [
+      "Width/2",
+      "(Depth/2)-(Width/2)"
+     ]
+    },
+    {
+     "start": [
+      "Width/2",
+      "(Depth/2)-(Width/2)"
+     ],
+     "end": [
+      "-(Width/2)",
+      "(Depth/2)-(Width/2)"
+     ],
+     "turn": 180
+    },
+    {
+     "start": [
+      "-(Width/2)",
+      "(Depth/2)-(Width/2)"
+     ],
+     "end": [
+      "-(Width/2)",
+      "-Depth/2+190"
+     ]
+    }
+   ],
+   "from": 0,
+   "to": 400,
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-(Width/2)",
+      "-Depth/2+190"
+     ],
+     "end": [
+      "Width/2",
+      "-Depth/2+190"
+     ]
+    },
+    {
+     "start": [
+      "Width/2",
+      "-Depth/2+190"
+     ],
+     "end": [
+      "Width/2",
+      "(Depth/2)-(Width/2)"
+     ]
+    },
+    {
+     "start": [
+      "Width/2",
+      "(Depth/2)-(Width/2)"
+     ],
+     "end": [
+      "-(Width/2)",
+      "(Depth/2)-(Width/2)"
+     ],
+     "turn": 180
+    },
+    {
+     "start": [
+      "-(Width/2)",
+      "(Depth/2)-(Width/2)"
+     ],
+     "end": [
+      "-(Width/2)",
+      "-Depth/2+190"
+     ]
+    },
+    {
+     "start": [
+      "-(Width/2-55)",
+      "-Depth/2+215"
+     ],
+     "end": [
+      "Width/2-55",
+      "-Depth/2+215"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-55",
+      "-Depth/2+215"
+     ],
+     "end": [
+      "Width/2-55",
+      "(Depth/2-55)-(Width/2-55)"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-55",
+      "(Depth/2-55)-(Width/2-55)"
+     ],
+     "end": [
+      "-(Width/2-55)",
+      "(Depth/2-55)-(Width/2-55)"
+     ],
+     "turn": 180
+    },
+    {
+     "start": [
+      "-(Width/2-55)",
+      "(Depth/2-55)-(Width/2-55)"
+     ],
+     "end": [
+      "-(Width/2-55)",
+      "-Depth/2+215"
+     ]
+    }
+   ],
+   "from": 400,
+   "to": 430,
+   "material": "PVC",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-(Width/2-10)",
+      "-Depth/2+200"
+     ],
+     "end": [
+      "Width/2-10",
+      "-Depth/2+200"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-10",
+      "-Depth/2+200"
+     ],
+     "end": [
+      "Width/2-10",
+      "(Depth/2-10)-(Width/2-10)"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-10",
+      "(Depth/2-10)-(Width/2-10)"
+     ],
+     "end": [
+      "-(Width/2-10)",
+      "(Depth/2-10)-(Width/2-10)"
+     ],
+     "turn": 180
+    },
+    {
+     "start": [
+      "-(Width/2-10)",
+      "(Depth/2-10)-(Width/2-10)"
+     ],
+     "end": [
+      "-(Width/2-10)",
+      "-Depth/2+200"
+     ]
+    }
+   ],
+   "from": 430,
+   "to": 445,
+   "material": "PVC",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+30",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-30",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-30",
+     "-Depth/2+220"
+    ],
+    [
+     "-Width/2+30",
+     "-Depth/2+220"
+    ]
+   ],
+   "from": 90,
+   "to": 400,
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+190"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2+190"
+    ]
+   ],
+   "from": 400,
+   "to": "Height-30",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2-5",
+     "-Depth/2-5"
+    ],
+    [
+     "Width/2+5",
+     "-Depth/2-5"
+    ],
+    [
+     "Width/2+5",
+     "-Depth/2+200"
+    ],
+    [
+     "-Width/2-5",
+     "-Depth/2+200"
+    ]
+   ],
+   "from": "Height-30",
+   "to": "Height",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     0,
+     "-Depth/2+110"
+    ],
+    "radius": 28
+   },
+   "from": "Height",
+   "to": "Height+10",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-(Width/2)",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2-Width/2"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     0,
+     "Depth/2-Width/2"
+    ],
+    "radius": "Width/2",
+    "from": 0,
+    "to": 180
+   }
+  },
+  {
+   "line": [
+    [
+     "-(Width/2)",
+     "Depth/2-Width/2"
+    ],
+    [
+     "-(Width/2)",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+190"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2+190"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+55",
+     "-Depth/2+190"
+    ],
+    [
+     "-Width/2+55",
+     "Depth/2-Width/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2-55",
+     "-Depth/2+190"
+    ],
+    [
+     "Width/2-55",
+     "Depth/2-Width/2"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     0,
+     "Depth/2-Width/2"
+    ],
+    "radius": "Width/2-55",
+    "from": 0,
+    "to": 180
+   }
+  },
+  {
+   "dot": {
+    "centre": [
+     0,
+     "-Depth/2+105"
+    ],
+    "radius": 25
+   }
+  }
+ ],
+ "kind": "wc",
+ "connectors": [
+  {
+   "kind": "pipe",
+   "name": "Esgoto DN100",
+   "domain": "waste",
+   "flow": "out",
+   "at": [
+    0,
+    "-Depth/2",
+    110
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "size": 100
+  },
+  {
+   "kind": "pipe",
+   "name": "Agua fria",
+   "domain": "cold",
+   "flow": "in",
+   "at": [
+    100,
+    "-Depth/2",
+    200
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "size": 20
+  }
+ ]
+}

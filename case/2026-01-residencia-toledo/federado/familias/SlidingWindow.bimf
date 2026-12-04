@@ -1,0 +1,815 @@
+{
+ "category": "window",
+ "forms": [
+  {
+   "from": "0",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "-Width / 2",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "-Width / 2",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ]
+    }
+   ],
+   "to": "Height"
+  },
+  {
+   "from": "0",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "Width / 2",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "Width / 2",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "Width / 2",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ]
+    }
+   ],
+   "to": "Height"
+  },
+  {
+   "from": "Height - Frame Width",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ]
+    }
+   ],
+   "to": "Height"
+  },
+  {
+   "from": "0",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2"
+     ]
+    }
+   ],
+   "to": "Frame Width"
+  },
+  {
+   "from": "Frame Width",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ]
+    },
+    {
+     "end": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-2"
+     ],
+     "start": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "-2"
+     ],
+     "start": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-2"
+     ]
+    },
+    {
+     "end": [
+      "-Width / 2 + Frame Width",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ],
+     "start": [
+      "-Width / 2 + Frame Width",
+      "-2"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width"
+  },
+  {
+   "from": "Frame Width",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "20",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ],
+     "start": [
+      "(20) - 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ]
+    },
+    {
+     "end": [
+      "20",
+      "-2"
+     ],
+     "start": [
+      "20",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ]
+    },
+    {
+     "end": [
+      "(20) - 40",
+      "-2"
+     ],
+     "start": [
+      "20",
+      "-2"
+     ]
+    },
+    {
+     "end": [
+      "(20) - 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ],
+     "start": [
+      "(20) - 40",
+      "-2"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width"
+  },
+  {
+   "from": "Frame Width",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "(20) - 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ],
+     "start": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ]
+    },
+    {
+     "end": [
+      "(20) - 40",
+      "-2"
+     ],
+     "start": [
+      "(20) - 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ]
+    },
+    {
+     "end": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-2"
+     ],
+     "start": [
+      "(20) - 40",
+      "-2"
+     ]
+    },
+    {
+     "end": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ],
+     "start": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-2"
+     ]
+    }
+   ],
+   "to": "Frame Width + 40"
+  },
+  {
+   "from": "Height - Frame Width - 40",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "(20) - 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ],
+     "start": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ]
+    },
+    {
+     "end": [
+      "(20) - 40",
+      "-2"
+     ],
+     "start": [
+      "(20) - 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ]
+    },
+    {
+     "end": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-2"
+     ],
+     "start": [
+      "(20) - 40",
+      "-2"
+     ]
+    },
+    {
+     "end": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-min(Frame Depth, Wall Thickness) / 2 + 5"
+     ],
+     "start": [
+      "(-Width / 2 + Frame Width) + 40",
+      "-2"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width"
+  },
+  {
+   "from": "Frame Width + 40",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Glass",
+   "sketch": [
+    {
+     "end": [
+      "(20) - 40",
+      "((-min(Frame Depth, Wall Thickness) / 2 + 5) + (-2)) / 2 - 3"
+     ],
+     "start": [
+      "(-Width / 2 + Frame Width) + 40",
+      "((-min(Frame Depth, Wall Thickness) / 2 + 5) + (-2)) / 2 - 3"
+     ]
+    },
+    {
+     "end": [
+      "(20) - 40",
+      "((-min(Frame Depth, Wall Thickness) / 2 + 5) + (-2)) / 2 + 3"
+     ],
+     "start": [
+      "(20) - 40",
+      "((-min(Frame Depth, Wall Thickness) / 2 + 5) + (-2)) / 2 - 3"
+     ]
+    },
+    {
+     "end": [
+      "(-Width / 2 + Frame Width) + 40",
+      "((-min(Frame Depth, Wall Thickness) / 2 + 5) + (-2)) / 2 + 3"
+     ],
+     "start": [
+      "(20) - 40",
+      "((-min(Frame Depth, Wall Thickness) / 2 + 5) + (-2)) / 2 + 3"
+     ]
+    },
+    {
+     "end": [
+      "(-Width / 2 + Frame Width) + 40",
+      "((-min(Frame Depth, Wall Thickness) / 2 + 5) + (-2)) / 2 - 3"
+     ],
+     "start": [
+      "(-Width / 2 + Frame Width) + 40",
+      "((-min(Frame Depth, Wall Thickness) / 2 + 5) + (-2)) / 2 + 3"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width - 40"
+  },
+  {
+   "from": "Frame Width",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "(-20) + 40",
+      "2"
+     ],
+     "start": [
+      "-20",
+      "2"
+     ]
+    },
+    {
+     "end": [
+      "(-20) + 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ],
+     "start": [
+      "(-20) + 40",
+      "2"
+     ]
+    },
+    {
+     "end": [
+      "-20",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ],
+     "start": [
+      "(-20) + 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ]
+    },
+    {
+     "end": [
+      "-20",
+      "2"
+     ],
+     "start": [
+      "-20",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width"
+  },
+  {
+   "from": "Frame Width",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "2"
+     ],
+     "start": [
+      "(Width / 2 - Frame Width) - 40",
+      "2"
+     ]
+    },
+    {
+     "end": [
+      "Width / 2 - Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "2"
+     ]
+    },
+    {
+     "end": [
+      "(Width / 2 - Frame Width) - 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ],
+     "start": [
+      "Width / 2 - Frame Width",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ]
+    },
+    {
+     "end": [
+      "(Width / 2 - Frame Width) - 40",
+      "2"
+     ],
+     "start": [
+      "(Width / 2 - Frame Width) - 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width"
+  },
+  {
+   "from": "Frame Width",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "(Width / 2 - Frame Width) - 40",
+      "2"
+     ],
+     "start": [
+      "(-20) + 40",
+      "2"
+     ]
+    },
+    {
+     "end": [
+      "(Width / 2 - Frame Width) - 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ],
+     "start": [
+      "(Width / 2 - Frame Width) - 40",
+      "2"
+     ]
+    },
+    {
+     "end": [
+      "(-20) + 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ],
+     "start": [
+      "(Width / 2 - Frame Width) - 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ]
+    },
+    {
+     "end": [
+      "(-20) + 40",
+      "2"
+     ],
+     "start": [
+      "(-20) + 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ]
+    }
+   ],
+   "to": "Frame Width + 40"
+  },
+  {
+   "from": "Height - Frame Width - 40",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Frame Material",
+   "sketch": [
+    {
+     "end": [
+      "(Width / 2 - Frame Width) - 40",
+      "2"
+     ],
+     "start": [
+      "(-20) + 40",
+      "2"
+     ]
+    },
+    {
+     "end": [
+      "(Width / 2 - Frame Width) - 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ],
+     "start": [
+      "(Width / 2 - Frame Width) - 40",
+      "2"
+     ]
+    },
+    {
+     "end": [
+      "(-20) + 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ],
+     "start": [
+      "(Width / 2 - Frame Width) - 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ]
+    },
+    {
+     "end": [
+      "(-20) + 40",
+      "2"
+     ],
+     "start": [
+      "(-20) + 40",
+      "min(Frame Depth, Wall Thickness) / 2 - 5"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width"
+  },
+  {
+   "from": "Frame Width + 40",
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "material": "Glass",
+   "sketch": [
+    {
+     "end": [
+      "(Width / 2 - Frame Width) - 40",
+      "((2) + (min(Frame Depth, Wall Thickness) / 2 - 5)) / 2 - 3"
+     ],
+     "start": [
+      "(-20) + 40",
+      "((2) + (min(Frame Depth, Wall Thickness) / 2 - 5)) / 2 - 3"
+     ]
+    },
+    {
+     "end": [
+      "(Width / 2 - Frame Width) - 40",
+      "((2) + (min(Frame Depth, Wall Thickness) / 2 - 5)) / 2 + 3"
+     ],
+     "start": [
+      "(Width / 2 - Frame Width) - 40",
+      "((2) + (min(Frame Depth, Wall Thickness) / 2 - 5)) / 2 - 3"
+     ]
+    },
+    {
+     "end": [
+      "(-20) + 40",
+      "((2) + (min(Frame Depth, Wall Thickness) / 2 - 5)) / 2 + 3"
+     ],
+     "start": [
+      "(Width / 2 - Frame Width) - 40",
+      "((2) + (min(Frame Depth, Wall Thickness) / 2 - 5)) / 2 + 3"
+     ]
+    },
+    {
+     "end": [
+      "(-20) + 40",
+      "((2) + (min(Frame Depth, Wall Thickness) / 2 - 5)) / 2 - 3"
+     ],
+     "start": [
+      "(-20) + 40",
+      "((2) + (min(Frame Depth, Wall Thickness) / 2 - 5)) / 2 + 3"
+     ]
+    }
+   ],
+   "to": "Height - Frame Width - 40"
+  }
+ ],
+ "operation": "sliding",
+ "parameters": [
+  {
+   "kind": "length",
+   "name": "Width",
+   "value": 1200.0
+  },
+  {
+   "kind": "length",
+   "name": "Height",
+   "value": 1500.0
+  },
+  {
+   "kind": "length",
+   "name": "Sill Height",
+   "value": 900.0
+  },
+  {
+   "kind": "length",
+   "name": "Frame Width",
+   "value": 50.0
+  },
+  {
+   "kind": "length",
+   "name": "Frame Depth",
+   "value": 90.0
+  },
+  {
+   "kind": "material",
+   "name": "Frame Material",
+   "value": "Metal"
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 20 04 02 02 00 00"
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width / 2 + Frame Width",
+     "-min(Frame Depth, Wall Thickness) / 4"
+    ],
+    [
+     "20",
+     "-min(Frame Depth, Wall Thickness) / 4"
+    ]
+   ],
+   "subcategory": "Opening"
+  },
+  {
+   "line": [
+    [
+     "-20",
+     "min(Frame Depth, Wall Thickness) / 4"
+    ],
+    [
+     "Width / 2 - Frame Width",
+     "min(Frame Depth, Wall Thickness) / 4"
+    ]
+   ],
+   "subcategory": "Opening"
+  }
+ ],
+ "types": {
+  "Janela - Correr 1200x1500": {
+   "Height": 1500,
+   "Sill Height": 600,
+   "Width": 1200
+  },
+  "Janela - Correr 1250x1500": {
+   "Height": 1500,
+   "Sill Height": 900,
+   "Width": 1250
+  },
+  "Janela - Correr 1300x1450": {
+   "Height": 1450,
+   "Sill Height": 900,
+   "Width": 1300
+  },
+  "Janela - Correr 1400x1500": {
+   "Height": 1500,
+   "Sill Height": 900,
+   "Width": 1400
+  },
+  "Janela - Correr 1500x1850": {
+   "Height": 1850,
+   "Sill Height": 900,
+   "Width": 1500
+  },
+  "Janela - Correr 1525x2350": {
+   "Frame Depth": 90,
+   "Frame Material": "Metal",
+   "Frame Width": 50,
+   "Height": 2350,
+   "Sill Height": 550,
+   "Width": 1525
+  },
+  "Janela - Correr 1570x2300": {
+   "Frame Depth": 90,
+   "Frame Material": "Metal",
+   "Frame Width": 50,
+   "Height": 2300,
+   "Sill Height": 600,
+   "Width": 1570
+  }
+ },
+ "name": "Sliding Window"
+}

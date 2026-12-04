@@ -1,0 +1,633 @@
+{
+ "name": "Portao Pedestre",
+ "category": "door",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 1000
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 1800
+  },
+  {
+   "name": "Frame",
+   "kind": "length",
+   "value": 40
+  },
+  {
+   "name": "Material",
+   "kind": "material",
+   "value": "Metal"
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 20 02 02 04 00 00"
+  }
+ ],
+ "types": {
+  "Portao - Pedestre 1000x1800": {},
+  "Portao - Pedestre 900x1800": {
+   "Width": 900
+  }
+ },
+ "forms": [
+  {
+   "plane": "xz",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2",
+      80
+     ],
+     "end": [
+      "Width/2",
+      80
+     ]
+    },
+    {
+     "start": [
+      "Width/2",
+      80
+     ],
+     "end": [
+      "Width/2",
+      "Height-20"
+     ]
+    },
+    {
+     "start": [
+      "Width/2",
+      "Height-20"
+     ],
+     "end": [
+      "-Width/2",
+      "Height-20"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2",
+      "Height-20"
+     ],
+     "end": [
+      "-Width/2",
+      80
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame",
+      120
+     ],
+     "end": [
+      "Width/2-Frame",
+      120
+     ]
+    },
+    {
+     "start": [
+      "Width/2-Frame",
+      120
+     ],
+     "end": [
+      "Width/2-Frame",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-Frame",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame",
+      120
+     ]
+    }
+   ],
+   "from": -25,
+   "to": 25,
+   "material": "Metal",
+   "visibility": {
+    "plan": true
+   }
+  },
+  {
+   "plane": "xz",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+Frame+(0)*(Width-2*Frame-16)/8",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(0)*(Width-2*Frame-16)/8+16",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(0)*(Width-2*Frame-16)/8+16",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(0)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(0)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(0)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(0)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(0)*(Width-2*Frame-16)/8",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(1)*(Width-2*Frame-16)/8",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(1)*(Width-2*Frame-16)/8+16",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(1)*(Width-2*Frame-16)/8+16",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(1)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(1)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(1)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(1)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(1)*(Width-2*Frame-16)/8",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(2)*(Width-2*Frame-16)/8",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(2)*(Width-2*Frame-16)/8+16",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(2)*(Width-2*Frame-16)/8+16",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(2)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(2)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(2)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(2)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(2)*(Width-2*Frame-16)/8",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(3)*(Width-2*Frame-16)/8",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(3)*(Width-2*Frame-16)/8+16",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(3)*(Width-2*Frame-16)/8+16",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(3)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(3)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(3)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(3)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(3)*(Width-2*Frame-16)/8",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(4)*(Width-2*Frame-16)/8",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(4)*(Width-2*Frame-16)/8+16",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(4)*(Width-2*Frame-16)/8+16",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(4)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(4)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(4)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(4)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(4)*(Width-2*Frame-16)/8",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(5)*(Width-2*Frame-16)/8",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(5)*(Width-2*Frame-16)/8+16",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(5)*(Width-2*Frame-16)/8+16",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(5)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(5)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(5)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(5)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(5)*(Width-2*Frame-16)/8",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(6)*(Width-2*Frame-16)/8",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(6)*(Width-2*Frame-16)/8+16",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(6)*(Width-2*Frame-16)/8+16",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(6)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(6)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(6)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(6)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(6)*(Width-2*Frame-16)/8",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(7)*(Width-2*Frame-16)/8",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(7)*(Width-2*Frame-16)/8+16",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(7)*(Width-2*Frame-16)/8+16",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(7)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(7)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(7)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(7)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(7)*(Width-2*Frame-16)/8",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(8)*(Width-2*Frame-16)/8",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(8)*(Width-2*Frame-16)/8+16",
+      120
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(8)*(Width-2*Frame-16)/8+16",
+      120
+     ],
+     "end": [
+      "-Width/2+Frame+(8)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(8)*(Width-2*Frame-16)/8+16",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(8)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+Frame+(8)*(Width-2*Frame-16)/8",
+      "Height-60"
+     ],
+     "end": [
+      "-Width/2+Frame+(8)*(Width-2*Frame-16)/8",
+      120
+     ]
+    }
+   ],
+   "from": -10,
+   "to": 10,
+   "material": "Metal",
+   "visibility": {
+    "plan": true
+   }
+  },
+  {
+   "plane": "xz",
+   "profile": [
+    [
+     "-Width/2+Frame",
+     "Height*0.5-20"
+    ],
+    [
+     "Width/2-Frame",
+     "Height*0.5-20"
+    ],
+    [
+     "Width/2-Frame",
+     "Height*0.5+20"
+    ],
+    [
+     "-Width/2+Frame",
+     "Height*0.5+20"
+    ]
+   ],
+   "from": -10,
+   "to": 10,
+   "material": "Metal"
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2-30",
+     -35
+    ],
+    [
+     "-Width/2",
+     -35
+    ],
+    [
+     "-Width/2",
+     35
+    ],
+    [
+     "-Width/2-30",
+     35
+    ]
+   ],
+   "from": 0,
+   "to": "Height",
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2",
+     -35
+    ],
+    [
+     "Width/2+30",
+     -35
+    ],
+    [
+     "Width/2+30",
+     35
+    ],
+    [
+     "Width/2",
+     35
+    ]
+   ],
+   "from": 0,
+   "to": "Height",
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-130",
+     25
+    ],
+    [
+     "Width/2-60",
+     25
+    ],
+    [
+     "Width/2-60",
+     45
+    ],
+    [
+     "Width/2-130",
+     45
+    ]
+   ],
+   "from": "Height*0.5-120",
+   "to": "Height*0.5+120",
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2+40",
+     25
+    ],
+    [
+     "-Width/2+40",
+     "25+Width-80"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     "-Width/2+40",
+     25
+    ],
+    "radius": "Width-80",
+    "from": 0,
+    "to": 90
+   }
+  }
+ ],
+ "operation": "swing"
+}

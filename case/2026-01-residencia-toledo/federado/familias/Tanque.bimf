@@ -1,0 +1,345 @@
+{
+ "name": "Tanque",
+ "category": "plumbing",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 520
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 530
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 850
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 38 16 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Tanque - Coluna 520x530x850": {},
+  "Tanque - Coluna 600x550x900": {
+   "Width": 600,
+   "Depth": 550,
+   "Height": 900
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     0,
+     "-Depth/2+110"
+    ],
+    "radius": 70
+   },
+   "from": 0,
+   "to": "Height-190",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height-190",
+   "to": "Height",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+40",
+     "-Depth/2+70"
+    ],
+    [
+     "Width/2-40",
+     "-Depth/2+70"
+    ],
+    [
+     "Width/2-40",
+     "Depth/2-190"
+    ],
+    [
+     "-Width/2+40",
+     "Depth/2-190"
+    ]
+   ],
+   "from": "Height-170",
+   "to": "Height+1",
+   "material": "Metal",
+   "void": true
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "Depth/2-170"
+    ],
+    [
+     "Width/2",
+     "Depth/2-170"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height-60",
+   "to": "Height+30",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+60",
+     "Depth/2-140"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2-140"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2-30"
+    ],
+    [
+     "-Width/2+60",
+     "Depth/2-30"
+    ]
+   ],
+   "from": "Height+30",
+   "to": "Height+34",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     0,
+     "-Depth/2+50"
+    ],
+    "radius": 14
+   },
+   "from": "Height",
+   "to": "Height+160",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-8",
+     "-Depth/2+50"
+    ],
+    [
+     "8",
+     "-Depth/2+50"
+    ],
+    [
+     "8",
+     "-Depth/2+240"
+    ],
+    [
+     "-8",
+     "-Depth/2+240"
+    ]
+   ],
+   "from": "Height+140",
+   "to": "Height+160",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+40",
+     "-Depth/2+70"
+    ],
+    [
+     "Width/2-40",
+     "-Depth/2+70"
+    ],
+    [
+     "Width/2-40",
+     "Depth/2-190"
+    ],
+    [
+     "-Width/2+40",
+     "Depth/2-190"
+    ],
+    [
+     "-Width/2+40",
+     "-Depth/2+70"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-170"
+    ],
+    [
+     "Width/2",
+     "Depth/2-170"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+60",
+     "Depth/2-130"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2-130"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+60",
+     "Depth/2-90"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2-90"
+    ]
+   ]
+  },
+  {
+   "dot": {
+    "centre": [
+     0,
+     "-Depth/2+130"
+    ],
+    "radius": 22
+   }
+  },
+  {
+   "dot": {
+    "centre": [
+     0,
+     "-Depth/2+50"
+    ],
+    "radius": 14
+   }
+  }
+ ],
+ "kind": "laundry",
+ "connectors": [
+  {
+   "kind": "pipe",
+   "name": "Agua fria",
+   "domain": "cold",
+   "flow": "in",
+   "at": [
+    0,
+    "-Depth/2",
+    "Height+100"
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "size": 20
+  },
+  {
+   "kind": "pipe",
+   "name": "Esgoto",
+   "domain": "waste",
+   "flow": "out",
+   "at": [
+    0,
+    "-Depth/2+130",
+    "Height-190"
+   ],
+   "direction": [
+    0,
+    0,
+    -1
+   ],
+   "size": 40
+  }
+ ]
+}

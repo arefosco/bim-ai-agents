@@ -1,0 +1,443 @@
+{
+ "name": "Lavatorio",
+ "category": "plumbing",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 500
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 400
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 850
+  },
+  {
+   "name": "Gabinete",
+   "kind": "yesno",
+   "value": false
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 38 16 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Lavatorio - Coluna 500x400x850": {},
+  "Lavatorio - Gabinete 600x450x850": {
+   "Width": 600,
+   "Depth": 450,
+   "Gabinete": true
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+10",
+     "-Depth/2+10"
+    ],
+    [
+     "Width/2-10",
+     "-Depth/2+10"
+    ],
+    [
+     "Width/2-10",
+     "Depth/2-30"
+    ],
+    [
+     "-Width/2+10",
+     "Depth/2-30"
+    ]
+   ],
+   "from": 60,
+   "to": "Height-90",
+   "material": "Timber",
+   "visible": "Gabinete",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+30",
+     "-Depth/2+30"
+    ],
+    [
+     "Width/2-30",
+     "-Depth/2+30"
+    ],
+    [
+     "Width/2-30",
+     "Depth/2-50"
+    ],
+    [
+     "-Width/2+30",
+     "Depth/2-50"
+    ]
+   ],
+   "from": 0,
+   "to": 60,
+   "material": "Timber",
+   "visible": "Gabinete",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+22",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2-22",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2-22",
+     "Depth/2-10"
+    ],
+    [
+     "-Width/2+22",
+     "Depth/2-10"
+    ]
+   ],
+   "from": 70,
+   "to": "Height-95",
+   "material": "Timber",
+   "visible": "Gabinete",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     0,
+     "-Depth/2+80"
+    ],
+    "radius": 65
+   },
+   "from": 0,
+   "to": "Height-110",
+   "material": "Porcelain",
+   "visible": "not(Gabinete)",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height-110",
+   "to": "Height-50",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+60"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2+60"
+    ]
+   ],
+   "from": "Height-50",
+   "to": "Height",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2+60"
+    ],
+    [
+     "-Width/2+40",
+     "-Depth/2+60"
+    ],
+    [
+     "-Width/2+40",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height-50",
+   "to": "Height-30",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-40",
+     "-Depth/2+60"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+60"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "Width/2-40",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height-50",
+   "to": "Height-30",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+40",
+     "Depth/2-40"
+    ],
+    [
+     "Width/2-40",
+     "Depth/2-40"
+    ],
+    [
+     "Width/2-40",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+40",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height-50",
+   "to": "Height-30",
+   "material": "Porcelain",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     0,
+     "-Depth/2+35+0"
+    ],
+    "radius": 14
+   },
+   "from": "Height-50",
+   "to": "Height+30",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-10",
+     "-Depth/2+30"
+    ],
+    [
+     "10",
+     "-Depth/2+30"
+    ],
+    [
+     "10",
+     "-Depth/2+160"
+    ],
+    [
+     "-10",
+     "-Depth/2+160"
+    ]
+   ],
+   "from": "Height+10",
+   "to": "Height+30",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     0,
+     "10"
+    ],
+    "radius": 22
+   },
+   "from": "Height-50",
+   "to": "Height-49",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2+60"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+60"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     0,
+     "10"
+    ],
+    "radius": "min(Width,Depth)/2-60",
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "dot": {
+    "centre": [
+     0,
+     "10"
+    ],
+    "radius": 22
+   }
+  },
+  {
+   "dot": {
+    "centre": [
+     0,
+     "-Depth/2+35"
+    ],
+    "radius": 14
+   }
+  }
+ ],
+ "kind": "lav",
+ "connectors": [
+  {
+   "kind": "pipe",
+   "name": "Agua fria",
+   "domain": "cold",
+   "flow": "in",
+   "at": [
+    "Width/4",
+    "-Depth/2",
+    "Height-250"
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "size": 20
+  },
+  {
+   "kind": "pipe",
+   "name": "Esgoto",
+   "domain": "waste",
+   "flow": "out",
+   "at": [
+    0,
+    "-Depth/2",
+    500
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "size": 40
+  }
+ ]
+}

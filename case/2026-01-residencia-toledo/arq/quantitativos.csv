@@ -1,0 +1,55 @@
+codigo_15965;descricao;unidade;quantidade;disciplina;origem_modelo;elemento_ifc;observacao
+3E 14 04 02 10 00 00;Cobertura - Telha cerâmica clara 150mm;m2;82.56;arq;modelo/arq.bimc;roof 2 un;área inclinada (NetArea do IFC)
+3E 14 04 02 10 00 00;Cobertura - Telha cerâmica clara e forro inclinado - 175mm;m2;35.97;arq;modelo/arq.bimc;roof 1 un;área inclinada (NetArea do IFC)
+3E 14 02 00 00 00 00;Parede - Alvenaria bloco 140 - 190mm;m2;176.98;arq;modelo/arq.bimc;wall 13 un;"área bruta 195.13 m2; volume líquido 33.63 m3"
+3E 14 02 00 00 00 00;Parede - Alvenaria bloco 90 - 140mm;m2;23.70;arq;modelo/arq.bimc;wall 3 un;"área bruta 28.74 m2; volume líquido 3.32 m3"
+3E 02 10 04 00 00 00;Muro - Alvenaria bloco 90 - 140mm;m2;5.63;arq;modelo/arq.bimc;wall 2 un;"área bruta 17.33 m2; volume líquido 0.79 m3"
+3E 16 02 00 00 00 00;Piso - Contrapiso 100mm;m2;102.46;arq;modelo/arq.bimc;floor 2 un;"volume 10.25 m3; área = volume / 0.100 m"
+3E 08 06 02 00 00 00;Rampa - Acesso de veiculos 100mm;m2;17.09;arq;modelo/arq.bimc;floor 1 un;"volume 1.71 m3; área = volume / 0.100 m"
+3E 16 02 00 00 00 00;Piso externo - Passeio 100mm;m2;35.65;arq;modelo/arq.bimc;floor 6 un;"volume 3.56 m3; área = volume / 0.100 m"
+4A 19 01 07 00 00 00;01 Sala/Cozinha;m2;25.71;arq;modelo/arq.bimc;room 1 un;"room_area=finish; área da planta do IFCSPACE (IFC sem NetFloorArea no room de forro inclinado)"
+4A 19 01 01 00 00 00;02 Quarto 1;m2;10.93;arq;modelo/arq.bimc;room 1 un;room_area=finish
+4A 19 01 01 00 00 00;03 Quarto 2;m2;9.99;arq;modelo/arq.bimc;room 1 un;room_area=finish
+4A 19 04 07 00 00 00;04 Banheiro;m2;3.54;arq;modelo/arq.bimc;room 1 un;room_area=finish
+4A 19 04 04 00 00 00;05 Lavanderia;m2;3.18;arq;modelo/arq.bimc;room 1 un;room_area=finish
+4A 19 04 13 00 00 00;06 Garagem;m2;36.96;arq;modelo/arq.bimc;room 1 un;room_area=finish
+4A 19 04 10 00 00 00;07 Circulação;m2;1.91;arq;modelo/arq.bimc;room 1 un;room_area=finish
+3E 56 06 00 00 00 00;Geladeira:Geladeira - 700x700x1800;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 38 16 00 00 00 00;Bancada Pia:Bancada - Pia com cuba 1200x550x900;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 56 06 00 00 00 00;Fogao:Fogao - 4 bocas 550x600x900;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 38 16 00 00 00 00;Lavatorio:Lavatorio - Coluna 500x400x850;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 38 16 00 00 00 00;Vaso Sanitario:Vaso sanitario - Caixa acoplada 360x700x830;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 38 16 00 00 00 00;Box Chuveiro:Box - Chuveiro 800x800x2000;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 56 06 00 00 00 00;Maquina de Lavar:Maquina de lavar - 600x650x850;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 38 16 00 00 00 00;Tanque:Tanque - Coluna 520x530x850;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 56 00 00 00 00 00;Carro Sedan:Carro - Sedan 1800x4700x1450;un;2;arq;modelo/arq.bimc;proxy 2 un;
+3E 12 10 02 02 00 00;Portico - Pilar 190 x 400;un;2;arq;modelo/arq.bimc;column 2 un;
+3E 12 06 02 00 00 00;Portico - Viga 190 x 400;m;5.69;arq;modelo/arq.bimc;beam 1 un;"1 un; comprimento = volume / seção"
+3E 20 02 02 08 00 00;Caixa do rolo 300 x 300;m;5.50;arq;modelo/arq.bimc;beam 1 un;"1 un; comprimento = volume / seção"
+3E 12 10 02 02 00 00;Cobertura - Pilar 150 x 150;un;8;arq;modelo/arq.bimc;column 8 un;
+3E 16 02 00 00 00 00;Calçada - Faixa permeável 100mm;m2;4.06;arq;modelo/arq.bimc;floor 2 un;"volume 0.41 m3; área = volume / 0.100 m"
+3E 50 06 04 00 00 00;Condensadora Split:Condensadora split - 800x300x550;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 40 02 00 00 00 00;Calha - chapa galvanizada 150x100;m;19.87;arq;modelo/arq.bimc;beam 4 un;"4 un; comprimento = volume / seção"
+3E 12 06 02 00 00 00;Platibanda - Viga frontal 190 x 1200;m;5.47;arq;modelo/arq.bimc;beam 1 un;"1 un; comprimento = volume / seção"
+3E 14 04 02 00 00 00;Rufo - chapa galvanizada 250x2;m;22.77;arq;modelo/arq.bimc;beam 5 un;"5 un; comprimento = volume / seção"
+3E 36 12 00 00 00 00;Reservatorio Retangular 1000 L:Reservatorio - Retangular 1000 L 2350x850x550;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 08 06 04 00 00 00;Escada Marinheiro:Escada marinheiro 450 x 3720;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 14 04 00 00 00 00;Laje plana impermeabilizada 120mm;m2;6.55;arq;modelo/arq.bimc;floor 1 un;"volume 0.79 m3; área = volume / 0.120 m"
+3E 14 02 00 00 00 00;Platibanda da laje - bloco 90 - 140mm;m2;5.54;arq;modelo/arq.bimc;wall 4 un;"área bruta 5.54 m2; volume líquido 0.78 m3"
+;Guarda-corpo - 1050mm;m;2.18;arq;modelo/arq.bimc;rail 1 un;"eixo do guarda-corpo 100971: 1,625 + 0,550 m (path 7710,11330; 9335,11330; 9335,10780)"
+3E 40 02 00 00 00 00;Floor Drain:150 x 150;un;2;arq;modelo/arq.bimc;proxy 2 un;
+3E 08 06 04 00 00 00;Escada Marinheiro Curta:Escada marinheiro 450 x 1730;un;1;arq;modelo/arq.bimc;proxy 1 un;
+3E 16 02 00 00 00 00;Terreno - Piso permeável 100mm;m2;42.39;arq;modelo/arq.bimc;floor 6 un;"volume 4.24 m3; área = volume / 0.100 m"
+3E 16 02 00 00 00 00;Pista - Asfalto 100mm;m2;30.00;arq;modelo/arq.bimc;floor 1 un;"volume 3.00 m3; área = volume / 0.100 m"
+3E 14 04 00 00 00 00;Plataforma do reservatorio - concreto 100mm;m2;4.45;arq;modelo/arq.bimc;floor 1 un;"volume 0.45 m3; área = volume / 0.100 m"
+3E 20 02 02 04 00 00;Single Door:Porta - Madeira 900x2100;un;1;arq;modelo/arq.bimc;door 1 un;
+3E 20 02 02 04 00 00;Single Door:Porta - Madeira 800x2100;un;4;arq;modelo/arq.bimc;door 4 un;
+3E 20 02 02 04 00 00;Portao Pedestre:Portao - Pedestre 1000x1800;un;1;arq;modelo/arq.bimc;door 1 un;
+3E 20 02 02 08 00 00;Portao Enrolar:Portao - Enrolar 5500x2400;un;1;arq;modelo/arq.bimc;door 1 un;
+3E 20 04 02 02 00 00;Sliding Window:Janela - Correr 1250x1500;un;1;arq;modelo/arq.bimc;window 1 un;
+3E 20 04 02 02 00 00;Sliding Window:Janela - Correr 1400x1500;un;1;arq;modelo/arq.bimc;window 1 un;
+3E 20 02 02 02 00 00;Porta Correr Aparente:Porta - Correr aparente 900x2100;un;2;arq;modelo/arq.bimc;door 2 un;
+3E 20 02 02 02 00 00;Porta Correr Aparente:Porta - Correr aparente 800x2100;un;1;arq;modelo/arq.bimc;door 1 un;
+3E 20 04 02 08 00 00;Janela Maxim-ar:Janela - Maxim-ar 1000x600;un;3;arq;modelo/arq.bimc;window 3 un;
+3E 20 04 02 02 00 00;Sliding Window:Janela - Correr 1525x2350;un;1;arq;modelo/arq.bimc;window 1 un;
+3E 56 04 00 00 00 00;"Mobiliario (layout LOD 200; fora do orçamento, BEP 7)";un;16;arq;modelo/arq.bimc;furniture;contagem apenas

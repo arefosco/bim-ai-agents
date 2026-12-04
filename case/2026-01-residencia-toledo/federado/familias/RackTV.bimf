@@ -1,0 +1,530 @@
+{
+ "name": "Rack TV",
+ "category": "furniture",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 1800
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 400
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 550
+  },
+  {
+   "name": "TV Width",
+   "kind": "length",
+   "value": 1230
+  },
+  {
+   "name": "TV Height",
+   "kind": "length",
+   "value": 710
+  },
+  {
+   "name": "TV",
+   "kind": "yesno",
+   "value": true
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 04 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Rack TV - 1800x400x550 com TV 55pol": {},
+  "Rack TV - 800x500x600 com TV 32pol": {
+   "Width": 800,
+   "Depth": 500,
+   "Height": 600,
+   "TV Width": 720,
+   "TV Height": 430
+  },
+  "Rack TV - 1500x400x550 com TV 43pol": {
+   "Width": 1500,
+   "TV Width": 960,
+   "TV Height": 560
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+30",
+     "-Depth/2+30"
+    ],
+    [
+     "Width/2-30",
+     "-Depth/2+30"
+    ],
+    [
+     "Width/2-30",
+     "Depth/2-30"
+    ],
+    [
+     "-Width/2+30",
+     "Depth/2-30"
+    ]
+   ],
+   "from": 0,
+   "to": 90,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "-Width/2+450",
+     "-Depth/2"
+    ],
+    [
+     "-Width/2+450",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2",
+     "Depth/2-18"
+    ]
+   ],
+   "from": 90,
+   "to": "Height",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-450",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2-18"
+    ],
+    [
+     "Width/2-450",
+     "Depth/2-18"
+    ]
+   ],
+   "from": 90,
+   "to": "Height",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+450",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-450",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-450",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+450",
+     "Depth/2-18"
+    ]
+   ],
+   "from": 90,
+   "to": 110,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+450",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-450",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-450",
+     "-Depth/2+18"
+    ],
+    [
+     "-Width/2+450",
+     "-Depth/2+18"
+    ]
+   ],
+   "from": 110,
+   "to": "Height",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+450",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-450",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-450",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+450",
+     "Depth/2-18"
+    ]
+   ],
+   "from": "Height-20",
+   "to": "Height",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+3",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+447",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+447",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+3",
+     "Depth/2"
+    ]
+   ],
+   "from": 95,
+   "to": "Height-5",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-447",
+     "Depth/2-18"
+    ],
+    [
+     "Width/2-3",
+     "Depth/2-18"
+    ],
+    [
+     "Width/2-3",
+     "Depth/2"
+    ],
+    [
+     "Width/2-447",
+     "Depth/2"
+    ]
+   ],
+   "from": 95,
+   "to": "Height-5",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+400",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+410",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+410",
+     "Depth/2+20"
+    ],
+    [
+     "-Width/2+400",
+     "Depth/2+20"
+    ]
+   ],
+   "from": "Height/2-100",
+   "to": "Height/2+100",
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-410",
+     "Depth/2"
+    ],
+    [
+     "Width/2-400",
+     "Depth/2"
+    ],
+    [
+     "Width/2-400",
+     "Depth/2+20"
+    ],
+    [
+     "Width/2-410",
+     "Depth/2+20"
+    ]
+   ],
+   "from": "Height/2-100",
+   "to": "Height/2+100",
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-300",
+     "-60"
+    ],
+    [
+     "300",
+     "-60"
+    ],
+    [
+     "300",
+     "60"
+    ],
+    [
+     "-300",
+     "60"
+    ]
+   ],
+   "from": "Height",
+   "to": "Height+12",
+   "material": "Preto",
+   "visible": "TV",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-TV Width/2",
+     "-20"
+    ],
+    [
+     "TV Width/2",
+     "-20"
+    ],
+    [
+     "TV Width/2",
+     "20"
+    ],
+    [
+     "-TV Width/2",
+     "20"
+    ]
+   ],
+   "from": "Height+60",
+   "to": "Height+60+TV Height",
+   "material": "Preto",
+   "visible": "TV",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-TV Width/2+25",
+     "20"
+    ],
+    [
+     "TV Width/2-25",
+     "20"
+    ],
+    [
+     "TV Width/2-25",
+     "22"
+    ],
+    [
+     "-TV Width/2+25",
+     "22"
+    ]
+   ],
+   "from": "Height+85",
+   "to": "Height+35+TV Height",
+   "material": "Glass",
+   "visible": "TV",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-30",
+     "-40"
+    ],
+    [
+     "30",
+     "-40"
+    ],
+    [
+     "30",
+     "20"
+    ],
+    [
+     "-30",
+     "20"
+    ]
+   ],
+   "from": "Height+12",
+   "to": "Height+60",
+   "material": "Preto",
+   "visible": "TV",
+   "visibility": {
+    "plan": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+450",
+     "-Depth/2"
+    ],
+    [
+     "-Width/2+450",
+     "Depth/2-18"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2-450",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-450",
+     "Depth/2-18"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-18"
+    ],
+    [
+     "Width/2",
+     "Depth/2-18"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-TV Width/2",
+     "-20"
+    ],
+    [
+     "TV Width/2",
+     "-20"
+    ],
+    [
+     "TV Width/2",
+     "20"
+    ],
+    [
+     "-TV Width/2",
+     "20"
+    ],
+    [
+     "-TV Width/2",
+     "-20"
+    ]
+   ],
+   "visible": "TV"
+  }
+ ]
+}

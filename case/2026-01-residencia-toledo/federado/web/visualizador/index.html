@@ -1,0 +1,170 @@
+<title>Residência Toledo 3D</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: viewport 3D à esquerda, painel técnico estreito à direita (empilha no celular) */
+:root {
+  --bg: #eef0ee; --panel: #f8f9f7; --fg: #1d2420; --muted: #5d6862; --line: #d3d8d4;
+  --accent: #b5532f; --canvas: #e4e8e5;
+  --f-text: "IBM Plex Sans", system-ui, sans-serif; --f-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #151a18; --panel: #1c2220; --fg: #e3e8e5; --muted: #95a29b; --line: #2f3833;
+  --accent: #e07a52; --canvas: #202725; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #151a18; --panel: #1c2220; --fg: #e3e8e5; --muted: #95a29b; --line: #2f3833;
+  --accent: #e07a52; --canvas: #202725; color-scheme: dark }
+html, body { height: 100%; }
+body { background: var(--bg); color: var(--fg); font-family: var(--f-text); }
+.app { display: grid; grid-template-columns: minmax(0, 1fr) 300px; height: 100%; }
+.view { position: relative; min-width: 0; background: var(--canvas); }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.hud { position: absolute; left: max(12px, env(safe-area-inset-left, 0px)); bottom: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+.hud button, .row button { font: 500 12px var(--f-text); letter-spacing: .02em; padding: 6px 10px; border: 1px solid var(--line);
+  background: var(--panel); color: var(--fg); border-radius: 4px; cursor: pointer; }
+.hud button:hover, .row button:hover { border-color: var(--accent); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pick { position: absolute; top: 12px; left: max(12px, env(safe-area-inset-left, 0px)); right: 12px; max-width: 420px;
+  background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); padding: 8px 10px; font-size: 13px; }
+.pick b { display: block; font-family: var(--f-mono); font-weight: 500; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+aside { border-left: 1px solid var(--line); background: var(--panel); overflow-y: auto;
+  padding-block: 16px; padding-left: 16px; padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 16px; align-content: start; }
+h1 { font-size: 17px; font-weight: 600; margin: 0; text-wrap: balance; }
+.meta { font-family: var(--f-mono); font-size: 11px; color: var(--muted); line-height: 1.6; margin: 4px 0 0; }
+h2 { font: 500 11px var(--f-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 6px; }
+.cats { display: grid; gap: 2px; }
+.cats label { display: grid; grid-template-columns: 16px 14px 1fr auto; gap: 8px; align-items: center; font-size: 13px; padding: 3px 0; cursor: pointer; }
+.sw { width: 14px; height: 14px; border-radius: 2px; border: 1px solid var(--line); }
+.n { font-family: var(--f-mono); font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 6px; flex-wrap: wrap; }
+.note { font-size: 12px; color: var(--muted); line-height: 1.5; margin: 0; }
+.err { color: var(--accent); }
+@media (max-width: 760px) {
+  .app { grid-template-columns: 1fr; grid-template-rows: 62vh auto; height: auto; }
+  aside { border-left: 0; border-top: 1px solid var(--line); }
+}
+</style>
+
+<div class="app">
+  <div class="view">
+    <canvas id="c" aria-label="Modelo 3D da residência"></canvas>
+    <div class="pick" id="pick"><b>Elemento</b><span id="pickTxt">Carregando modelo…</span></div>
+    <div class="hud" role="group" aria-label="Vistas">
+      <button id="vNorte">Fachada norte</button>
+      <button id="vSO">Fundos (sudoeste)</button>
+      <button id="vTopo">Planta (topo)</button>
+    </div>
+  </div>
+  <aside>
+    <div>
+      <h1>Residência unifamiliar — Toledo-PR</h1>
+      <p class="meta">2026-01-residencia-toledo · ARQ P3A R09<br>Lote 10 × 25 m · ZR1 · ZB 3A · norte para a rua</p>
+    </div>
+    <div>
+      <h2>Camadas</h2>
+      <div class="cats" id="cats"></div>
+    </div>
+    <div>
+      <h2>Cobertura</h2>
+      <div class="row">
+        <button id="tRoof" aria-pressed="false">Ocultar telhado</button>
+        <button id="tAll">Mostrar tudo</button>
+      </div>
+    </div>
+    <p class="note">Arraste para girar, role ou pince para aproximar, botão direito (ou dois dedos) para deslocar. Toque num elemento para identificá-lo pelo nome do IFC.</p>
+    <p class="note">Modelo gerado do IFC do anteprojeto arquitetônico (BIMcraft → IfcOpenShell → glTF). Estudo de piloto, sem valor de projeto executivo até o P6.</p>
+  </aside>
+</div>
+
+<script src="modelo.js"></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+const NOMES = { parede: "Paredes", cobertura: "Cobertura (telha)", calha_rufo: "Calhas e rufos", porta: "Portas", portao: "Portões",
+  vidro: "Vidros", caixilho: "Caixilhos", piso: "Pisos internos", piso_externo: "Pisos externos e calçada", concreto: "Concreto (pórtico, platibanda)",
+  mobiliario: "Mobiliário", loucas: "Louças", equipamento: "Equipamentos", reservatorio: "Reservatório", veiculo: "Veículos", lote: "Lote" };
+
+const canvas = document.getElementById("c");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 500);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8f88, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 1.6); sun.position.set(-8, 20, -14); scene.add(sun);
+
+function bg() { scene.background = new THREE.Color(getComputedStyle(document.documentElement).getPropertyValue("--canvas").trim() || "#e4e8e5"); }
+bg(); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", bg);
+new MutationObserver(bg).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+function resize() { const r = canvas.parentElement.getBoundingClientRect();
+  renderer.setSize(r.width, r.height, false); camera.aspect = r.width / r.height; camera.updateProjectionMatrix(); }
+new ResizeObserver(resize).observe(canvas.parentElement);
+
+const grupos = {};
+const pickTxt = document.getElementById("pickTxt");
+const centro = new THREE.Vector3(0, 1.5, 1.5);
+function vista(pos) { camera.position.copy(pos); controls.target.copy(centro); controls.update(); }
+// glTF y-up; origem no centro do lote; rua (norte) no lado +z (calçada até z 15,5)
+const V = { norte: new THREE.Vector3(6, 9, 30), so: new THREE.Vector3(-20, 12, -22), topo: new THREE.Vector3(0.01, 40, 1.5) };
+
+function glbBuffer() { const s = atob(window.MODELO_GLB || ""); const b = new Uint8Array(s.length);
+  for (let i = 0; i < s.length; i++) b[i] = s.charCodeAt(i); return b.buffer; }
+new GLTFLoader().parse(glbBuffer(), "", (g) => {
+  scene.add(g.scene);
+  g.scene.traverse((o) => {
+    if (!o.isMesh) return;
+    const cat = (o.name || o.parent?.name || "outros").split("__")[0];
+    (grupos[cat] ||= []).push(o);
+  });
+  montarCamadas(); vista(V.norte);
+  pickTxt.textContent = "Toque num elemento para ver o nome.";
+}, () => { pickTxt.innerHTML = '<span class="err">Não foi possível carregar o modelo 3D.</span>'; });
+
+function corDe(m) { const mat = Array.isArray(m.material) ? m.material[0] : m.material; return mat?.color ? "#" + mat.color.getHexString() : "transparent"; }
+function montarCamadas() {
+  const box = document.getElementById("cats");
+  Object.keys(grupos).sort((a, b) => (NOMES[a] || a).localeCompare(NOMES[b] || b, "pt")).forEach((cat) => {
+    const id = "cat-" + cat;
+    const l = document.createElement("label"); l.htmlFor = id;
+    l.innerHTML = `<input type="checkbox" id="${id}" checked><span class="sw" style="background:${corDe(grupos[cat][0])}"></span><span>${NOMES[cat] || cat}</span><span class="n">${grupos[cat].length}</span>`;
+    l.querySelector("input").addEventListener("change", (e) => { grupos[cat].forEach((m) => (m.visible = e.target.checked)); syncRoof(); });
+    box.append(l);
+  });
+}
+function setCat(cat, on) { (grupos[cat] || []).forEach((m) => (m.visible = on)); const cb = document.getElementById("cat-" + cat); if (cb) cb.checked = on; }
+const tRoof = document.getElementById("tRoof");
+function syncRoof() { const off = (grupos.cobertura || []).every((m) => !m.visible);
+  tRoof.textContent = off ? "Mostrar telhado" : "Ocultar telhado"; tRoof.setAttribute("aria-pressed", String(off)); }
+tRoof.onclick = () => { const off = tRoof.getAttribute("aria-pressed") !== "true"; setCat("cobertura", !off); setCat("calha_rufo", !off); setCat("reservatorio", !off); syncRoof(); };
+document.getElementById("tAll").onclick = () => { Object.keys(grupos).forEach((c) => setCat(c, true)); syncRoof(); };
+document.getElementById("vNorte").onclick = () => vista(V.norte);
+document.getElementById("vSO").onclick = () => vista(V.so);
+document.getElementById("vTopo").onclick = () => vista(V.topo);
+
+const ray = new THREE.Raycaster(), p = new THREE.Vector2(); let down = null, marcado = null, corAnt = null;
+canvas.addEventListener("pointerdown", (e) => (down = [e.clientX, e.clientY]));
+canvas.addEventListener("pointerup", (e) => {
+  if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 5) return;
+  const r = canvas.getBoundingClientRect();
+  p.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+  ray.setFromCamera(p, camera);
+  const hit = ray.intersectObjects(scene.children, true).find((h) => h.object.visible && h.object.isMesh);
+  if (marcado) { marcado.material.emissive?.copy(corAnt); marcado = null; }
+  if (!hit) { pickTxt.textContent = "Nenhum elemento."; return; }
+  const o = hit.object, partes = (o.name || o.parent?.name || "").split("__");
+  pickTxt.textContent = `${NOMES[partes[0]] || partes[0]} · ${partes[1] || "—"}${partes[2] ? " · #" + partes[2] : ""}`;
+  if (o.material?.emissive) { o.material = o.material.clone(); corAnt = o.material.emissive.clone(); o.material.emissive.set(0x5a2410); marcado = o; }
+});
+
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>

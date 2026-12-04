@@ -1,0 +1,264 @@
+{
+ "name": "Armario Aereo",
+ "category": "casework",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 1200
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 350
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 700
+  },
+  {
+   "name": "Base Height",
+   "kind": "length",
+   "value": 1450
+  },
+  {
+   "name": "Portas",
+   "kind": "integer",
+   "value": 2
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 04 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Armario aereo - 1200x350x700": {},
+  "Armario aereo - 1800x350x700": {
+   "Width": 1800,
+   "Portas": 3
+  },
+  "Armario aereo - 800x350x700": {
+   "Width": 800
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2",
+     "Depth/2-18"
+    ]
+   ],
+   "from": "Base Height",
+   "to": "Base Height+Height",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+(0)*Width/Portas+2",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+1*Width/Portas-2",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+1*Width/Portas-2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+(0)*Width/Portas+2",
+     "Depth/2"
+    ]
+   ],
+   "from": "Base Height+5",
+   "to": "Base Height+Height-5",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+(1)*Width/Portas+2",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+2*Width/Portas-2",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+2*Width/Portas-2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+(1)*Width/Portas+2",
+     "Depth/2"
+    ]
+   ],
+   "from": "Base Height+5",
+   "to": "Base Height+Height-5",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+(2)*Width/Portas+2",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+3*Width/Portas-2",
+     "Depth/2-18"
+    ],
+    [
+     "-Width/2+3*Width/Portas-2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+(2)*Width/Portas+2",
+     "Depth/2"
+    ]
+   ],
+   "from": "Base Height+5",
+   "to": "Base Height+Height-5",
+   "material": "Timber",
+   "visible": "Portas>=3",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+1*Width/Portas-40",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+1*Width/Portas-30",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+1*Width/Portas-30",
+     "Depth/2+20"
+    ],
+    [
+     "-Width/2+1*Width/Portas-40",
+     "Depth/2+20"
+    ]
+   ],
+   "from": "Base Height+Height-250",
+   "to": "Base Height+Height-80",
+   "material": "Metal",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+2*Width/Portas-40",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+2*Width/Portas-30",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+2*Width/Portas-30",
+     "Depth/2+20"
+    ],
+    [
+     "-Width/2+2*Width/Portas-40",
+     "Depth/2+20"
+    ]
+   ],
+   "from": "Base Height+Height-250",
+   "to": "Base Height+Height-80",
+   "material": "Metal",
+   "visible": "Portas>=3",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ]
+   ]
+  }
+ ]
+}

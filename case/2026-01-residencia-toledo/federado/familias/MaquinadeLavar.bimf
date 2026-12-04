@@ -1,0 +1,421 @@
+{
+ "name": "Maquina de Lavar",
+ "category": "generic",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 600
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 650
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 850
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 06 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Maquina de lavar - 600x650x850": {},
+  "Maquina de lavar - 600x700x1000": {
+   "Depth": 700,
+   "Height": 1000
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+30",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "-Width/2+80",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+80",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "-Width/2+80",
+      "-Depth/2+80"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+80",
+      "-Depth/2+80"
+     ],
+     "end": [
+      "-Width/2+30",
+      "-Depth/2+80"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+30",
+      "-Depth/2+80"
+     ],
+     "end": [
+      "-Width/2+30",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-80",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "Width/2-30",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "-Depth/2+30"
+     ],
+     "end": [
+      "Width/2-30",
+      "-Depth/2+80"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "-Depth/2+80"
+     ],
+     "end": [
+      "Width/2-80",
+      "-Depth/2+80"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-80",
+      "-Depth/2+80"
+     ],
+     "end": [
+      "Width/2-80",
+      "-Depth/2+30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+30",
+      "Depth/2-80"
+     ],
+     "end": [
+      "-Width/2+80",
+      "Depth/2-80"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+80",
+      "Depth/2-80"
+     ],
+     "end": [
+      "-Width/2+80",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+80",
+      "Depth/2-30"
+     ],
+     "end": [
+      "-Width/2+30",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+30",
+      "Depth/2-30"
+     ],
+     "end": [
+      "-Width/2+30",
+      "Depth/2-80"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-80",
+      "Depth/2-80"
+     ],
+     "end": [
+      "Width/2-30",
+      "Depth/2-80"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "Depth/2-80"
+     ],
+     "end": [
+      "Width/2-30",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-30",
+      "Depth/2-30"
+     ],
+     "end": [
+      "Width/2-80",
+      "Depth/2-30"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-80",
+      "Depth/2-30"
+     ],
+     "end": [
+      "Width/2-80",
+      "Depth/2-80"
+     ]
+    }
+   ],
+   "from": 0,
+   "to": 20,
+   "material": "Preto",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": 20,
+   "to": "Height",
+   "material": "Esmalte branco",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+20",
+     "Depth/2"
+    ],
+    [
+     "Width/2-20",
+     "Depth/2"
+    ],
+    [
+     "Width/2-20",
+     "Depth/2+8"
+    ],
+    [
+     "-Width/2+20",
+     "Depth/2+8"
+    ]
+   ],
+   "from": "Height-170",
+   "to": "Height-30",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xz",
+   "sketch": [
+    {
+     "centre": [
+      0,
+      "(Height-170)/2+10"
+     ],
+     "radius": 210
+    },
+    {
+     "centre": [
+      0,
+      "(Height-170)/2+10"
+     ],
+     "radius": 175
+    }
+   ],
+   "from": "Depth/2",
+   "to": "Depth/2+25",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xz",
+   "circle": {
+    "centre": [
+     0,
+     "(Height-170)/2+10"
+    ],
+    "radius": 175
+   },
+   "from": "Depth/2",
+   "to": "Depth/2+12",
+   "material": "Glass",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xz",
+   "circle": {
+    "centre": [
+     "Width/2-90",
+     "Height-100"
+    ],
+    "radius": 22
+   },
+   "from": "Depth/2+8",
+   "to": "Depth/2+30",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-70"
+    ],
+    [
+     "Width/2",
+     "Depth/2-70"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     0,
+     "Depth/2-70-Width/4"
+    ],
+    "radius": "Width/4",
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "text": {
+    "at": [
+     0,
+     "-Depth/4"
+    ],
+    "height": 110,
+    "value": "MLR",
+    "align": "center"
+   }
+  }
+ ],
+ "ifc": {
+  "class": "IFCELECTRICAPPLIANCE",
+  "predefined": "WASHINGMACHINE"
+ },
+ "connectors": [
+  {
+   "kind": "pipe",
+   "name": "Agua fria",
+   "domain": "cold",
+   "flow": "in",
+   "at": [
+    "Width/2-100",
+    "-Depth/2",
+    900
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "size": 20
+  },
+  {
+   "kind": "pipe",
+   "name": "Esgoto",
+   "domain": "waste",
+   "flow": "out",
+   "at": [
+    "-Width/2+100",
+    "-Depth/2",
+    700
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "size": 40
+  }
+ ]
+}

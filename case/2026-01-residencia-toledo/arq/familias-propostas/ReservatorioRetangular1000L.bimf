@@ -1,0 +1,543 @@
+{
+ "name": "Reservatorio Retangular 1000 L",
+ "category": "generic",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 2350
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 850
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 550
+  },
+  {
+   "name": "LidX",
+   "kind": "length",
+   "value": 300
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 36 12 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Reservatorio - Retangular 1000 L 2350x850x550": {}
+ },
+ "forms": [
+  {
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "from": 0,
+   "to": "Height-15",
+   "material": "Polietileno azul",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+0+50",
+      "-Depth/2+0"
+     ],
+     "end": [
+      "Width/2-0-50",
+      "-Depth/2+0"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-0-50",
+      "-Depth/2+0"
+     ],
+     "end": [
+      "Width/2-0",
+      "-Depth/2+0+50"
+     ],
+     "turn": 90
+    },
+    {
+     "start": [
+      "Width/2-0",
+      "-Depth/2+0+50"
+     ],
+     "end": [
+      "Width/2-0",
+      "Depth/2-0-50"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-0",
+      "Depth/2-0-50"
+     ],
+     "end": [
+      "Width/2-0-50",
+      "Depth/2-0"
+     ],
+     "turn": 90
+    },
+    {
+     "start": [
+      "Width/2-0-50",
+      "Depth/2-0"
+     ],
+     "end": [
+      "-Width/2+0+50",
+      "Depth/2-0"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+0+50",
+      "Depth/2-0"
+     ],
+     "end": [
+      "-Width/2+0",
+      "Depth/2-0-50"
+     ],
+     "turn": 90
+    },
+    {
+     "start": [
+      "-Width/2+0",
+      "Depth/2-0-50"
+     ],
+     "end": [
+      "-Width/2+0",
+      "-Depth/2+0+50"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+0",
+      "-Depth/2+0+50"
+     ],
+     "end": [
+      "-Width/2+0+50",
+      "-Depth/2+0"
+     ],
+     "turn": 90
+    }
+   ],
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "from": "Height-15",
+   "to": "Height",
+   "material": "Preto",
+   "circle": {
+    "centre": [
+     "LidX",
+     0
+    ],
+    "radius": 300
+   },
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "host": {
+    "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+   },
+   "from": "Height-15",
+   "to": "Height-5",
+   "material": "Polietileno azul",
+   "sketch": [
+    {
+     "start": [
+      "-Width/2+40+10",
+      "-Depth/2+40"
+     ],
+     "end": [
+      "Width/2-40-10",
+      "-Depth/2+40"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-40-10",
+      "-Depth/2+40"
+     ],
+     "end": [
+      "Width/2-40",
+      "-Depth/2+40+10"
+     ],
+     "turn": 90
+    },
+    {
+     "start": [
+      "Width/2-40",
+      "-Depth/2+40+10"
+     ],
+     "end": [
+      "Width/2-40",
+      "Depth/2-40-10"
+     ]
+    },
+    {
+     "start": [
+      "Width/2-40",
+      "Depth/2-40-10"
+     ],
+     "end": [
+      "Width/2-40-10",
+      "Depth/2-40"
+     ],
+     "turn": 90
+    },
+    {
+     "start": [
+      "Width/2-40-10",
+      "Depth/2-40"
+     ],
+     "end": [
+      "-Width/2+40+10",
+      "Depth/2-40"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+40+10",
+      "Depth/2-40"
+     ],
+     "end": [
+      "-Width/2+40",
+      "Depth/2-40-10"
+     ],
+     "turn": 90
+    },
+    {
+     "start": [
+      "-Width/2+40",
+      "Depth/2-40-10"
+     ],
+     "end": [
+      "-Width/2+40",
+      "-Depth/2+40+10"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+40",
+      "-Depth/2+40+10"
+     ],
+     "end": [
+      "-Width/2+40+10",
+      "-Depth/2+40"
+     ],
+     "turn": 90
+    }
+   ],
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2+50",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-50",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2",
+     "-Depth/2+50"
+    ],
+    [
+     "Width/2",
+     "Depth/2-50"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2-50",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+50",
+     "Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-50"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2+50"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     "Width/2-50",
+     "-Depth/2+50"
+    ],
+    "radius": 50,
+    "from": 270,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "Width/2-50",
+     "Depth/2-50"
+    ],
+    "radius": 50,
+    "from": 0,
+    "to": 90
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "-Width/2+50",
+     "Depth/2-50"
+    ],
+    "radius": 50,
+    "from": 90,
+    "to": 180
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "-Width/2+50",
+     "-Depth/2+50"
+    ],
+    "radius": 50,
+    "from": 180,
+    "to": 270
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     "LidX",
+     0
+    ],
+    "radius": 300,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "line": [
+    [
+     "LidX-300",
+     0
+    ],
+    [
+     "LidX+300",
+     0
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "LidX",
+     -300
+    ],
+    [
+     "LidX",
+     300
+    ]
+   ]
+  },
+  {
+   "text": {
+    "at": [
+     "LidX",
+     0
+    ],
+    "height": 60,
+    "value": "TAMPA 600",
+    "align": "center"
+   }
+  },
+  {
+   "dot": {
+    "centre": [
+     "-Width/2",
+     0
+    ],
+    "radius": 25
+   }
+  },
+  {
+   "text": {
+    "at": [
+     "-Width/2+(-120)",
+     0
+    ],
+    "height": 55,
+    "value": "E",
+    "align": "center"
+   }
+  },
+  {
+   "dot": {
+    "centre": [
+     "Width/2",
+     0
+    ],
+    "radius": 25
+   }
+  },
+  {
+   "text": {
+    "at": [
+     "Width/2+(120)",
+     0
+    ],
+    "height": 55,
+    "value": "S",
+    "align": "center"
+   }
+  },
+  {
+   "dot": {
+    "centre": [
+     "Width/2",
+     -200
+    ],
+    "radius": 25
+   }
+  },
+  {
+   "text": {
+    "at": [
+     "Width/2+(120)",
+     -200
+    ],
+    "height": 55,
+    "value": "EX",
+    "align": "center"
+   }
+  },
+  {
+   "dot": {
+    "centre": [
+     "-Width/2",
+     -200
+    ],
+    "radius": 25
+   }
+  },
+  {
+   "text": {
+    "at": [
+     "-Width/2+(-120)",
+     -200
+    ],
+    "height": 55,
+    "value": "L",
+    "align": "center"
+   }
+  }
+ ],
+ "ifc": {
+  "class": "IFCTANK",
+  "predefined": "STORAGE"
+ },
+ "connectors": [
+  {
+   "kind": "pipe",
+   "name": "Entrada",
+   "domain": "cold",
+   "flow": "in",
+   "at": [
+    "-Width/2",
+    0,
+    "Height-90"
+   ],
+   "direction": [
+    -1,
+    0,
+    0
+   ],
+   "size": 32
+  },
+  {
+   "kind": "pipe",
+   "name": "Saida",
+   "domain": "cold",
+   "flow": "out",
+   "at": [
+    "Width/2",
+    0,
+    100
+   ],
+   "direction": [
+    1,
+    0,
+    0
+   ],
+   "size": 32
+  },
+  {
+   "kind": "pipe",
+   "name": "Extravasor",
+   "domain": "waste",
+   "flow": "out",
+   "at": [
+    "Width/2",
+    -200,
+    "Height-70"
+   ],
+   "direction": [
+    1,
+    0,
+    0
+   ],
+   "size": 40
+  },
+  {
+   "kind": "pipe",
+   "name": "Limpeza",
+   "domain": "waste",
+   "flow": "out",
+   "at": [
+    "-Width/2",
+    -200,
+    40
+   ],
+   "direction": [
+    -1,
+    0,
+    0
+   ],
+   "size": 40
+  }
+ ]
+}

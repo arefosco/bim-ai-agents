@@ -1,0 +1,523 @@
+{
+ "name": "Box Chuveiro",
+ "category": "plumbing",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 800
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 800
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 2000
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 38 16 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Box - Chuveiro 800x800x2000": {},
+  "Box - Chuveiro 900x900x2000": {
+   "Width": 900,
+   "Depth": 900
+  },
+  "Box - Chuveiro 800x1200x2000": {
+   "Depth": 1200
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": 0,
+   "to": 90,
+   "material": "Ceramic tile",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": 90,
+   "to": 130,
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "Depth/2-30"
+    ],
+    [
+     "-Width/2+30",
+     "Depth/2-30"
+    ],
+    [
+     "-Width/2+30",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": 130,
+   "to": "Height-100",
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-30",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "Width/2-30",
+     "Depth/2"
+    ]
+   ],
+   "from": 130,
+   "to": "Height-100",
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": "Height-130",
+   "to": "Height-100",
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+30",
+     "Depth/2-20"
+    ],
+    [
+     "0",
+     "Depth/2-20"
+    ],
+    [
+     "0",
+     "Depth/2-12"
+    ],
+    [
+     "-Width/2+30",
+     "Depth/2-12"
+    ]
+   ],
+   "from": 130,
+   "to": "Height-130",
+   "material": "Glass",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-5",
+     "Depth/2-12"
+    ],
+    [
+     "Width/2-30",
+     "Depth/2-12"
+    ],
+    [
+     "Width/2-30",
+     "Depth/2-4"
+    ],
+    [
+     "-5",
+     "Depth/2-4"
+    ]
+   ],
+   "from": 130,
+   "to": "Height-130",
+   "material": "Glass",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-4",
+     "Depth/2-30"
+    ],
+    [
+     "6",
+     "Depth/2-30"
+    ],
+    [
+     "6",
+     "Depth/2"
+    ],
+    [
+     "-4",
+     "Depth/2"
+    ]
+   ],
+   "from": 130,
+   "to": "Height-130",
+   "material": "Metal",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-12",
+     "-Depth/2+10"
+    ],
+    [
+     "Width/2-4",
+     "-Depth/2+10"
+    ],
+    [
+     "Width/2-4",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2-12",
+     "Depth/2-30"
+    ]
+   ],
+   "from": 130,
+   "to": "Height-130",
+   "material": "Glass",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+300",
+     "Depth/2-60"
+    ],
+    [
+     "-Width/2+500",
+     "Depth/2-60"
+    ],
+    [
+     "-Width/2+500",
+     "Depth/2-30"
+    ],
+    [
+     "-Width/2+300",
+     "Depth/2-30"
+    ]
+   ],
+   "from": 1000,
+   "to": 1030,
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-8",
+     "-Depth/2"
+    ],
+    [
+     "8",
+     "-Depth/2"
+    ],
+    [
+     "8",
+     "-Depth/2+240"
+    ],
+    [
+     "-8",
+     "-Depth/2+240"
+    ]
+   ],
+   "from": 2000,
+   "to": 2020,
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     0,
+     "-Depth/2+240"
+    ],
+    "radius": 90
+   },
+   "from": 1980,
+   "to": 2000,
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+50",
+     "-Depth/2"
+    ],
+    [
+     "-Width/2+130",
+     "-Depth/2"
+    ],
+    [
+     "-Width/2+130",
+     "-Depth/2+30"
+    ],
+    [
+     "-Width/2+50",
+     "-Depth/2+30"
+    ]
+   ],
+   "from": 1100,
+   "to": 1180,
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-20"
+    ],
+    [
+     "Width/2",
+     "Depth/2-20"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-30"
+    ],
+    [
+     "Width/2",
+     "Depth/2-30"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "Width/2-8",
+     "-Depth/2"
+    ],
+    [
+     "Width/2-8",
+     "Depth/2-30"
+    ]
+   ]
+  },
+  {
+   "arc": {
+    "centre": [
+     0,
+     0
+    ],
+    "radius": 40,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "dot": {
+    "centre": [
+     0,
+     0
+    ],
+    "radius": 14
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     0,
+     "-Depth/2+240"
+    ],
+    "radius": 90,
+    "from": 0,
+    "to": 360
+   }
+  },
+  {
+   "arc": {
+    "centre": [
+     0,
+     "-Depth/2+240"
+    ],
+    "radius": 55,
+    "from": 0,
+    "to": 360
+   }
+  }
+ ],
+ "kind": "shower",
+ "connectors": [
+  {
+   "kind": "pipe",
+   "name": "Agua fria",
+   "domain": "cold",
+   "flow": "in",
+   "at": [
+    0,
+    "-Depth/2",
+    2000
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "size": 20
+  },
+  {
+   "kind": "pipe",
+   "name": "Ralo",
+   "domain": "waste",
+   "flow": "out",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "direction": [
+    0,
+    0,
+    -1
+   ],
+   "size": 40
+  }
+ ]
+}

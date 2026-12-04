@@ -1,0 +1,700 @@
+{
+ "name": "Bancada Pia",
+ "category": "plumbing",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 1200
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 550
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 900
+  },
+  {
+   "name": "Portas",
+   "kind": "integer",
+   "value": 2
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 38 16 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Bancada - Pia com cuba 1200x550x900": {},
+  "Bancada - Pia com cuba 1500x600x900": {
+   "Width": 1500,
+   "Depth": 600,
+   "Portas": 3
+  },
+  "Bancada - Pia com cuba 1800x600x900": {
+   "Width": 1800,
+   "Depth": 600,
+   "Portas": 4
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+30",
+     "-Depth/2+30"
+    ],
+    [
+     "Width/2-30",
+     "-Depth/2+30"
+    ],
+    [
+     "Width/2-30",
+     "Depth/2-50"
+    ],
+    [
+     "-Width/2+30",
+     "Depth/2-50"
+    ]
+   ],
+   "from": 0,
+   "to": 100,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2-20"
+    ],
+    [
+     "-Width/2",
+     "Depth/2-20"
+    ]
+   ],
+   "from": 100,
+   "to": "Height-30",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2+30"
+    ],
+    [
+     "-Width/2",
+     "Depth/2+30"
+    ]
+   ],
+   "from": "Height-30",
+   "to": "Height",
+   "material": "Granito",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+(0)*Width/Portas+2",
+     "Depth/2-20"
+    ],
+    [
+     "-Width/2+1*Width/Portas-2",
+     "Depth/2-20"
+    ],
+    [
+     "-Width/2+1*Width/Portas-2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+(0)*Width/Portas+2",
+     "Depth/2"
+    ]
+   ],
+   "from": 105,
+   "to": "Height-35",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+1*Width/Portas-90",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+1*Width/Portas-80",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+1*Width/Portas-80",
+     "Depth/2+20"
+    ],
+    [
+     "-Width/2+1*Width/Portas-90",
+     "Depth/2+20"
+    ]
+   ],
+   "from": "Height-300",
+   "to": "Height-100",
+   "material": "Metal",
+   "visible": "Portas>=1",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+(1)*Width/Portas+2",
+     "Depth/2-20"
+    ],
+    [
+     "-Width/2+2*Width/Portas-2",
+     "Depth/2-20"
+    ],
+    [
+     "-Width/2+2*Width/Portas-2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+(1)*Width/Portas+2",
+     "Depth/2"
+    ]
+   ],
+   "from": 105,
+   "to": "Height-35",
+   "material": "Timber",
+   "visible": "Portas>=2",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+2*Width/Portas-90",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+2*Width/Portas-80",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+2*Width/Portas-80",
+     "Depth/2+20"
+    ],
+    [
+     "-Width/2+2*Width/Portas-90",
+     "Depth/2+20"
+    ]
+   ],
+   "from": "Height-300",
+   "to": "Height-100",
+   "material": "Metal",
+   "visible": "Portas>=2",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+(2)*Width/Portas+2",
+     "Depth/2-20"
+    ],
+    [
+     "-Width/2+3*Width/Portas-2",
+     "Depth/2-20"
+    ],
+    [
+     "-Width/2+3*Width/Portas-2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+(2)*Width/Portas+2",
+     "Depth/2"
+    ]
+   ],
+   "from": 105,
+   "to": "Height-35",
+   "material": "Timber",
+   "visible": "Portas>=3",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+3*Width/Portas-90",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+3*Width/Portas-80",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+3*Width/Portas-80",
+     "Depth/2+20"
+    ],
+    [
+     "-Width/2+3*Width/Portas-90",
+     "Depth/2+20"
+    ]
+   ],
+   "from": "Height-300",
+   "to": "Height-100",
+   "material": "Metal",
+   "visible": "Portas>=3",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+(3)*Width/Portas+2",
+     "Depth/2-20"
+    ],
+    [
+     "-Width/2+4*Width/Portas-2",
+     "Depth/2-20"
+    ],
+    [
+     "-Width/2+4*Width/Portas-2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+(3)*Width/Portas+2",
+     "Depth/2"
+    ]
+   ],
+   "from": 105,
+   "to": "Height-35",
+   "material": "Timber",
+   "visible": "Portas>=4",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+4*Width/Portas-90",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+4*Width/Portas-80",
+     "Depth/2"
+    ],
+    [
+     "-Width/2+4*Width/Portas-80",
+     "Depth/2+20"
+    ],
+    [
+     "-Width/2+4*Width/Portas-90",
+     "Depth/2+20"
+    ]
+   ],
+   "from": "Height-300",
+   "to": "Height-100",
+   "material": "Metal",
+   "visible": "Portas>=4",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+180",
+     "-Depth/2+110"
+    ],
+    [
+     "-Width/2+740",
+     "-Depth/2+110"
+    ],
+    [
+     "-Width/2+740",
+     "Depth/2-110"
+    ],
+    [
+     "-Width/2+180",
+     "Depth/2-110"
+    ]
+   ],
+   "from": "Height-250",
+   "to": "Height+1",
+   "material": "Metal",
+   "void": true
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+180",
+     "-Depth/2+110"
+    ],
+    [
+     "-Width/2+740",
+     "-Depth/2+110"
+    ],
+    [
+     "-Width/2+740",
+     "Depth/2-110"
+    ],
+    [
+     "-Width/2+180",
+     "Depth/2-110"
+    ]
+   ],
+   "from": "Height-250",
+   "to": "Height-235",
+   "material": "Inox",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "sketch": [
+    {
+     "start": [
+      "(-Width/2+180)-15",
+      "(-Depth/2+110)-15"
+     ],
+     "end": [
+      "(-Width/2+740)+15",
+      "(-Depth/2+110)-15"
+     ]
+    },
+    {
+     "start": [
+      "(-Width/2+740)+15",
+      "(-Depth/2+110)-15"
+     ],
+     "end": [
+      "(-Width/2+740)+15",
+      "(Depth/2-110)+15"
+     ]
+    },
+    {
+     "start": [
+      "(-Width/2+740)+15",
+      "(Depth/2-110)+15"
+     ],
+     "end": [
+      "(-Width/2+180)-15",
+      "(Depth/2-110)+15"
+     ]
+    },
+    {
+     "start": [
+      "(-Width/2+180)-15",
+      "(Depth/2-110)+15"
+     ],
+     "end": [
+      "(-Width/2+180)-15",
+      "(-Depth/2+110)-15"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+180",
+      "-Depth/2+110"
+     ],
+     "end": [
+      "-Width/2+740",
+      "-Depth/2+110"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+740",
+      "-Depth/2+110"
+     ],
+     "end": [
+      "-Width/2+740",
+      "Depth/2-110"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+740",
+      "Depth/2-110"
+     ],
+     "end": [
+      "-Width/2+180",
+      "Depth/2-110"
+     ]
+    },
+    {
+     "start": [
+      "-Width/2+180",
+      "Depth/2-110"
+     ],
+     "end": [
+      "-Width/2+180",
+      "-Depth/2+110"
+     ]
+    }
+   ],
+   "from": "Height-250",
+   "to": "Height",
+   "material": "Inox",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     "((-Width/2+180)+(-Width/2+740))/2",
+     "-Depth/2+55"
+    ],
+    "radius": 20
+   },
+   "from": "Height",
+   "to": "Height+40",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "circle": {
+    "centre": [
+     "((-Width/2+180)+(-Width/2+740))/2",
+     "-Depth/2+55"
+    ],
+    "radius": 12
+   },
+   "from": "Height+40",
+   "to": "Height+230",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "((-Width/2+180)+(-Width/2+740))/2-12",
+     "-Depth/2+55"
+    ],
+    [
+     "((-Width/2+180)+(-Width/2+740))/2+12",
+     "-Depth/2+55"
+    ],
+    [
+     "((-Width/2+180)+(-Width/2+740))/2+12",
+     "-Depth/2+280"
+    ],
+    [
+     "((-Width/2+180)+(-Width/2+740))/2-12",
+     "-Depth/2+280"
+    ]
+   ],
+   "from": "Height+210",
+   "to": "Height+230",
+   "material": "Inox",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2+30"
+    ],
+    [
+     "-Width/2",
+     "Depth/2+30"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+180",
+     "-Depth/2+110"
+    ],
+    [
+     "-Width/2+740",
+     "-Depth/2+110"
+    ],
+    [
+     "-Width/2+740",
+     "Depth/2-110"
+    ],
+    [
+     "-Width/2+180",
+     "Depth/2-110"
+    ],
+    [
+     "-Width/2+180",
+     "-Depth/2+110"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "(-Width/2+180)+25",
+     "(-Depth/2+110)+25"
+    ],
+    [
+     "(-Width/2+740)-25",
+     "(-Depth/2+110)+25"
+    ],
+    [
+     "(-Width/2+740)-25",
+     "(Depth/2-110)-25"
+    ],
+    [
+     "(-Width/2+180)+25",
+     "(Depth/2-110)-25"
+    ],
+    [
+     "(-Width/2+180)+25",
+     "(-Depth/2+110)+25"
+    ]
+   ]
+  },
+  {
+   "dot": {
+    "centre": [
+     "((-Width/2+180)+(-Width/2+740))/2",
+     0
+    ],
+    "radius": 25
+   }
+  },
+  {
+   "dot": {
+    "centre": [
+     "((-Width/2+180)+(-Width/2+740))/2",
+     "-Depth/2+55"
+    ],
+    "radius": 20
+   }
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-20"
+    ],
+    [
+     "Width/2",
+     "Depth/2-20"
+    ]
+   ]
+  }
+ ],
+ "kind": "sink",
+ "connectors": [
+  {
+   "kind": "pipe",
+   "name": "Agua fria",
+   "domain": "cold",
+   "flow": "in",
+   "at": [
+    "((-Width/2+180)+(-Width/2+740))/2",
+    "-Depth/2",
+    600
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "size": 20
+  },
+  {
+   "kind": "pipe",
+   "name": "Esgoto",
+   "domain": "waste",
+   "flow": "out",
+   "at": [
+    "((-Width/2+180)+(-Width/2+740))/2",
+    0,
+    450
+   ],
+   "direction": [
+    0,
+    0,
+    -1
+   ],
+   "size": 40
+  }
+ ]
+}

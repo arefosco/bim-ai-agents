@@ -1,0 +1,198 @@
+{
+ "name": "Evaporadora Hi-Wall",
+ "category": "generic",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 840
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 200
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 290
+  },
+  {
+   "name": "Base Height",
+   "kind": "length",
+   "value": 1900
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 50 06 02 00 00 00"
+  }
+ ],
+ "types": {
+  "Evaporadora hi-wall - 9000 a 12000 BTU 840x200x290": {},
+  "Evaporadora hi-wall - 18000 BTU 1000x230x320": {
+   "Width": 1000,
+   "Depth": 230,
+   "Height": 320
+  }
+ },
+ "forms": [
+  {
+   "plane": "yz",
+   "profile": [
+    [
+     "Depth*-0.5000",
+     "Base Height+Height*0.00000"
+    ],
+    [
+     "Depth*0.3000",
+     "Base Height+Height*0.00000"
+    ],
+    [
+     "Depth*0.5000",
+     "Base Height+Height*0.17241"
+    ],
+    [
+     "Depth*0.5000",
+     "Base Height+Height*0.86207"
+    ],
+    [
+     "Depth*0.3000",
+     "Base Height+Height*1.00000"
+    ],
+    [
+     "Depth*-0.5000",
+     "Base Height+Height*1.00000"
+    ]
+   ],
+   "from": "-Width/2",
+   "to": "Width/2",
+   "material": "Esmalte branco",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+40",
+     "Depth/2-60"
+    ],
+    [
+     "Width/2-40",
+     "Depth/2-60"
+    ],
+    [
+     "Width/2-40",
+     "Depth/2+1"
+    ],
+    [
+     "-Width/2+40",
+     "Depth/2+1"
+    ]
+   ],
+   "from": "Base Height+Height*0.06",
+   "to": "Base Height+Height*0.18",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "Width/2-110",
+     "Depth/2-20"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2-20"
+    ],
+    [
+     "Width/2-60",
+     "Depth/2+3"
+    ],
+    [
+     "Width/2-110",
+     "Depth/2+3"
+    ]
+   ],
+   "from": "Base Height+Height*0.55",
+   "to": "Base Height+Height*0.65",
+   "material": "Preto",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2-50"
+    ],
+    [
+     "Width/2",
+     "Depth/2-50"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ]
+   ]
+  }
+ ],
+ "ifc": {
+  "class": "IFCUNITARYEQUIPMENT",
+  "predefined": "SPLITSYSTEM"
+ }
+}

@@ -1,0 +1,9 @@
+material {"name": "Granito", "color": "#46464a", "cut": "solid"}
+material {"name": "Inox", "color": "#b8bcc2", "cut": "solid"}
+material {"name": "Roupa de cama", "color": "#ece8de", "cut": "none"}
+material {"name": "Lataria", "color": "#8e949c", "cut": "solid"}
+material {"name": "Esmalte branco", "color": "#f2f2ee", "cut": "solid"}
+material {"name": "Preto", "color": "#26262a", "cut": "solid"}
+material {"name": "Polietileno azul", "color": "#2f5f9e", "cut": "solid"}
+material {"name": "Aluminio", "color": "#c9ccd0", "cut": "solid"}
+material {"name": "Vidro escuro", "color": "#2b3540", "cut": "none"}

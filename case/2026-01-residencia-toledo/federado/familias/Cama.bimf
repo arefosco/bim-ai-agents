@@ -1,0 +1,361 @@
+{
+ "name": "Cama",
+ "category": "furniture",
+ "parameters": [
+  {
+   "name": "Width",
+   "kind": "length",
+   "value": 1400
+  },
+  {
+   "name": "Depth",
+   "kind": "length",
+   "value": 1900
+  },
+  {
+   "name": "Height",
+   "kind": "length",
+   "value": 450
+  },
+  {
+   "name": "Headboard Height",
+   "kind": "length",
+   "value": 1000
+  },
+  {
+   "name": "Material",
+   "kind": "material",
+   "value": "Timber"
+  },
+  {
+   "name": "Classificacao 3E",
+   "kind": "text",
+   "value": "3E 56 04 00 00 00 00"
+  }
+ ],
+ "types": {
+  "Cama - Casal 1400x1900x450": {
+   "Width": 1400,
+   "Depth": 1900,
+   "Height": 450,
+   "Headboard Height": 1000
+  },
+  "Cama - Solteiro 800x1900x450": {
+   "Width": 800,
+   "Depth": 1900,
+   "Height": 450,
+   "Headboard Height": 850
+  },
+  "Cama - Solteiro 900x1900x450": {
+   "Width": 900,
+   "Depth": 1900,
+   "Height": 450,
+   "Headboard Height": 850
+  }
+ },
+ "forms": [
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+40",
+     "-Depth/2+40"
+    ],
+    [
+     "Width/2-40",
+     "-Depth/2+40"
+    ],
+    [
+     "Width/2-40",
+     "Depth/2-40"
+    ],
+    [
+     "-Width/2+40",
+     "Depth/2-40"
+    ]
+   ],
+   "from": 0,
+   "to": 90,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ]
+   ],
+   "from": 90,
+   "to": 280,
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+15",
+     "-Depth/2+70"
+    ],
+    [
+     "Width/2-15",
+     "-Depth/2+70"
+    ],
+    [
+     "Width/2-15",
+     "Depth/2-15"
+    ],
+    [
+     "-Width/2+15",
+     "Depth/2-15"
+    ]
+   ],
+   "from": 280,
+   "to": "Height",
+   "material": "Roupa de cama",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2-0",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+60"
+    ],
+    [
+     "-Width/2-0",
+     "-Depth/2+60"
+    ]
+   ],
+   "from": 0,
+   "to": "Headboard Height",
+   "material": "Timber",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+15",
+     "-Depth/2+520"
+    ],
+    [
+     "Width/2-15",
+     "-Depth/2+520"
+    ],
+    [
+     "Width/2-15",
+     "Depth/2-10"
+    ],
+    [
+     "-Width/2+15",
+     "Depth/2-10"
+    ]
+   ],
+   "from": "Height",
+   "to": "Height+50",
+   "material": "Fabric",
+   "visibility": {
+    "plan": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "-Width/2+60",
+     "-Depth/2+90"
+    ],
+    [
+     "if(Width>1000,-20,Width/2-60)",
+     "-Depth/2+90"
+    ],
+    [
+     "if(Width>1000,-20,Width/2-60)",
+     "-Depth/2+450"
+    ],
+    [
+     "-Width/2+60",
+     "-Depth/2+450"
+    ]
+   ],
+   "from": "Height",
+   "to": "Height+110",
+   "material": "Roupa de cama",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  },
+  {
+   "plane": "xy",
+   "profile": [
+    [
+     "20",
+     "-Depth/2+90"
+    ],
+    [
+     "Width/2-60",
+     "-Depth/2+90"
+    ],
+    [
+     "Width/2-60",
+     "-Depth/2+450"
+    ],
+    [
+     "20",
+     "-Depth/2+450"
+    ]
+   ],
+   "from": "Height",
+   "to": "Height+110",
+   "material": "Roupa de cama",
+   "visible": "Width>1000",
+   "visibility": {
+    "plan": false,
+    "coarse": false
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "-Depth/2"
+    ],
+    [
+     "Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "Depth/2"
+    ],
+    [
+     "-Width/2",
+     "-Depth/2"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2+60"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+60"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2+60",
+     "-Depth/2+90"
+    ],
+    [
+     "if(Width>1000,-20,Width/2-60)",
+     "-Depth/2+90"
+    ],
+    [
+     "if(Width>1000,-20,Width/2-60)",
+     "-Depth/2+450"
+    ],
+    [
+     "-Width/2+60",
+     "-Depth/2+450"
+    ],
+    [
+     "-Width/2+60",
+     "-Depth/2+90"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "20",
+     "-Depth/2+90"
+    ],
+    [
+     "Width/2-60",
+     "-Depth/2+90"
+    ],
+    [
+     "Width/2-60",
+     "-Depth/2+450"
+    ],
+    [
+     "20",
+     "-Depth/2+450"
+    ],
+    [
+     "20",
+     "-Depth/2+90"
+    ]
+   ],
+   "visible": "Width>1000"
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2+520"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+520"
+    ]
+   ]
+  },
+  {
+   "line": [
+    [
+     "-Width/2",
+     "-Depth/2+600"
+    ],
+    [
+     "Width/2",
+     "-Depth/2+600"
+    ]
+   ]
+  }
+ ]
+}
