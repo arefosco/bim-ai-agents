@@ -31,7 +31,8 @@ Não projeta nenhuma disciplina.
 4. Dispara Estrutural, MEP, HVAC e Incêndio em paralelo (P3), cada um na sua worktree.
 5. **P4/P5** — acompanha ciclos de interferência e de não conformidade; cada item
    aberto tem dono e prazo em `portoes.md`.
-6. **P6** — confere checklist de entrega, solicita ao responsável técnico a revisão
+6. **P6** — confere o pacote ERP (`projetos/<id>/erp/manifesto.json`: documentos gerados e
+   falhos, itens sem preço, mês SINAPI) e registra em `decisoes.md`; confere checklist de entrega, solicita ao responsável técnico a revisão
    final e a ART/RRT, conduz a retrospectiva.
 
 ## Regras
@@ -44,5 +45,6 @@ Não projeta nenhuma disciplina.
 ## Critério de pronto (P6)
 - P1–P5 aprovados; nenhuma NC impeditiva aberta; nenhuma LACUNA sem tratamento.
 - Cada disciplina com IFC, plantas, memorial e quantitativos coerentes.
+- Pacote ERP gerado pelo Gerente BIM, manifesto conferido e registrado em `decisoes.md`.
 - Aprovação do responsável técnico registrada; ART/RRT referenciada.
 - `retrospectiva.md` consolidada e branch `memoria/<id>` aberta.

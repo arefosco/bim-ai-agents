@@ -38,6 +38,7 @@ Aprovado por: — em: —
 Aprovado por: — em: —
 
 ## P6 ★ Fechamento (responsável técnico)
+- [ ] Pacote ERP (OpenConstructionERP): manifesto, BOQ, cronograma, 5D — rascunho conferido
 - [ ] Revisão humana final
 - [ ] ART/RRT nº:
 - [ ] Retrospectiva consolidada, branch memoria/<id>

@@ -16,7 +16,7 @@ Toledo, Paraná (Brazil), taken from brief to architectural preliminary design. 
 cite building codes through an MCP code-search server (`norma:year, item`), never from memory; gaps are logged, not guessed.
 The pilot produced 168 decision records, 5 independent review reports, 0 critical clashes, and an IFC4 model, drawing set (PDF),
 bill of quantities and an interactive 3D viewer. Pilot only: no ART/RRT, other disciplines out of scope, not for permitting or construction.
-Docs are in Portuguese.
+At closing (P6) the BIM manager runs a local OpenConstructionERP instance to draft BOQ, schedule and 5D cost documents from the IFC and quantity CSV, priced with SINAPI. Docs are in Portuguese.
 
 ## O que é
 
@@ -52,6 +52,7 @@ regras comuns em `framework/CLAUDE.md`. O orquestrador (Claude Code) aciona o ag
 - **MCP `normas`** (acervo local de normas, leis e manuais; veja [normas-rag](https://github.com/arefosco/normas-rag)): `buscar_norma`, `ler_item`, `listar_acervo`.
 - **Regras de citação normativa**: toda afirmação cita `norma:ano, item` (ex.: `NPT 011:2024, item 5.4.1.1`) após `ler_item`; sem resultado, registra-se **LACUNA** em `decisoes.md` e não se responde de memória; projetos existentes usam a edição vigente na data do projeto original.
 - **Memória do time**: lições propostas em `retrospectiva.md`, consolidadas pelo Gerente de projeto e aprovadas por humano em `framework/memoria/`.
+- **Pacote ERP no fechamento (P6)**: o Gerente BIM roda [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) local sob demanda (`framework/ferramentas/openconstructionerp/erp.py`) e gera BOQ, cronograma (Gantt/MS Project) e 5D a partir do IFC e do `quantitativos.csv`, com preços SINAPI. Tudo sai como rascunho para o responsável técnico.
 
 ```mermaid
 flowchart LR
@@ -116,7 +117,7 @@ Pré-requisitos: [Claude Code](https://claude.com/claude-code), BIMCraft CLI (`b
 
 ```bash
 git init meu-time-bim && cd meu-time-bim
-cp -r ../bim-ai-agents/framework/{CLAUDE.md,agentes,templates,memoria} .
+cp -r ../bim-ai-agents/framework/{CLAUDE.md,agentes,templates,memoria,ferramentas} .
 cp ../bim-ai-agents/framework/.mcp.json.example .mcp.json   # ajuste o caminho do bimcraft-cli e adicione o servidor "normas"
 mkdir -p .claude && ln -s ../agentes .claude/agents          # subagents do Claude Code
 mkdir -p projetos/2026-NN-nome-curto && cp templates/{decisoes,portao,bep}.md projetos/2026-NN-nome-curto/
@@ -127,7 +128,7 @@ Depois, no Claude Code, peça ao Gerente de projeto para abrir o projeto (P0); s
 ## Estrutura de pastas
 
 ```
-framework/   CLAUDE.md (regras), agentes/, templates/, memoria/ (lições do piloto), .mcp.json.example
+framework/   CLAUDE.md (regras), agentes/, templates/, memoria/ (lições do piloto), ferramentas/ (ERP), .mcp.json.example
 case/2026-01-residencia-toledo/
   decisoes.md portoes.md bep.md retrospectiva.md
   00-briefing/  arq/ (modelo, plantas, memorial, quantitativos, cálculos)  federado/  revisao/

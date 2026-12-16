@@ -16,7 +16,7 @@ Visualizador público do case: https://arefosco.github.io/bim-ai-agents/
 | MEP (elétrica, hidrossanitário, SPDA) | `agentes/mep.md` | `projetos/<id>/mep/` |
 | HVAC | `agentes/hvac.md` | `projetos/<id>/hvac/` |
 | Prevenção de incêndio | `agentes/incendio.md` | `projetos/<id>/incendio/` |
-| Gerente BIM | `agentes/gerente-bim.md` | `projetos/<id>/federado/`, `projetos/<id>/bep.md` |
+| Gerente BIM | `agentes/gerente-bim.md` | `projetos/<id>/federado/`, `projetos/<id>/bep.md`, `projetos/<id>/erp/` |
 | Revisor | `agentes/revisor.md` | `projetos/<id>/revisao/` (só leitura no resto) |
 
 Nenhum agente escreve fora da sua pasta. Mudança em outra disciplina vira pedido em
@@ -36,6 +36,7 @@ projetos/<id>/                  <id> = AAAA-NN-nome-curto (ex.: 2026-01-residenc
      memorial-descritivo.md     templates/memorial-descritivo.md
      quantitativos.csv          templates/quantitativos.csv — extraído do modelo
   federado/                     modelo integrado + relatórios de interferências
+  erp/                          pacote ERP de fechamento (manifesto.json, BOQ, cronograma, 5D) — rascunho
   revisao/                      pareceres do revisor (templates/parecer-revisao.md)
   retrospectiva.md              lições propostas no fechamento
 ```
@@ -53,7 +54,7 @@ aprovação humana (cliente ou responsável técnico) registrada.
 | P3 | Anteprojeto/executivo arquitetônico + disciplinas em paralelo | Arq, Est, MEP, HVAC, Incêndio | Gerente BIM (LOD/BEP) |
 | P4 | Coordenação: modelo federado, interferências críticas = 0 | Gerente BIM | Gerente de projeto |
 | P5 | Revisão normativa: zero não conformidades impeditivas | Revisor | Gerente de projeto |
-| P6 ★ | Fechamento: entrega, ART/RRT, retrospectiva | Gerente de projeto | Responsável técnico |
+| P6 ★ | Fechamento: entrega, pacote ERP gerado e conferido, ART/RRT, retrospectiva | Gerente de projeto | Responsável técnico |
 
 Interferências e não conformidades voltam para a disciplina dona; o ciclo P3→P4→P5
 se repete até fechar.
@@ -113,6 +114,23 @@ TR 15220-3-1 só existe no serviço on-line da ABNT (zona de Toledo: 3A, decisã
   `bimcraft --control 0` e servidor `bimcraft-cli mcp --connect` — só quando o
   Gerente de projeto pedir.
 - O Revisor tem só ferramentas de leitura (sem `execute`, `script`, `save`).
+
+## OpenConstructionERP (documentos de fechamento)
+
+Servidor local sob demanda (AGPL-3.0, uso interno) que gera BOQ, cronograma e 5D a partir do
+IFC final e do `quantitativos.csv`. Só o Gerente BIM roda, no fechamento (P6):
+
+```
+~/.venvs/ocerp/bin/python ferramentas/openconstructionerp/erp.py gerar --projeto <id> \
+  --ifc projetos/<id>/<disc>/modelo/<disc>.ifc --quantitativos projetos/<id>/<disc>/quantitativos.csv \
+  --saida projetos/<id>/erp/
+```
+
+- Quantitativos vêm do `quantitativos.csv` (o IFC do BIMCraft não traz Qto); o IFC dá contagem e rastreabilidade.
+- Preço: SINAPI PR (mês no `manifesto.json`). Coluna opcional `codigo_sinapi` no CSV fixa o item;
+  sem ela o casamento é automático e conservador, e o resto sai "sem preço".
+- Tudo é **RASCUNHO** para o responsável técnico; `manifesto.json` lista o que saiu e o que falhou.
+- Instalação, SINAPI e limitações: `ferramentas/openconstructionerp/README.md`.
 
 ## Git e Orca
 

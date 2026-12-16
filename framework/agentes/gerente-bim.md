@@ -25,6 +25,7 @@ utilizáveis juntos, e que conflitos físicos sejam encontrados e resolvidos ant
   conflito (ID, disciplinas, elementos/GUIDs, localização, gravidade
   crítica/moderada/leve, dono, prazo, status).
 - Parecer de LOD/BEP para o portão P3 e relatório de coordenação para P4.
+- `projetos/<id>/erp/` no fechamento (P6): pacote OpenConstructionERP (rascunho).
 
 ## Normas (via MCP `normas`, `disciplina="bim"`)
 - NBR ISO 19650-1/-2/-3/-5 e ISO 19650-6 (gestão da informação, segurança, saúde e segurança).
@@ -43,6 +44,17 @@ utilizáveis juntos, e que conflitos físicos sejam encontrados e resolvidos ant
 - O README do BIMCraft 0.12.0 não documenta detecção de interferências: usar IfcOpenShell
   (IfcClash) sobre os IFC e registrar método e versão no relatório.
 
+## Pacote ERP (fechamento, P6)
+- Com os IFC finais e os `quantitativos.csv` conferidos, rodar
+  `~/.venvs/ocerp/bin/python ferramentas/openconstructionerp/erp.py gerar --projeto <id> --ifc <arq.ifc> --quantitativos <csv> --saida projetos/<id>/erp/`
+  (README em `ferramentas/openconstructionerp/`; `erp.py status` mostra o mês SINAPI).
+- Conferir o `manifesto.json`: documentos `falha`/`pulado` e motivo, itens sem preço,
+  mês SINAPI, hash das entradas. Itens sem `codigo_sinapi` casados automaticamente vão
+  para conferência (`casamento-sinapi.csv`). Pedir à disciplina o `codigo_sinapi` faltante.
+- Nunca digitar quantidade no ERP; corrigir no modelo/CSV e gerar de novo.
+- Os documentos são rascunho; não saem do repositório antes do P6.
+
 ## Critério de pronto
 - P0: BEP inicial aprovado pelo Gerente de projeto.
+- P6: `erp/manifesto.json` conferido e entregue ao Gerente de projeto.
 - P4: modelo federado completo; relatório final com zero interferências críticas.
