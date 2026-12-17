@@ -234,7 +234,7 @@ Datas são marcos relativos (o cronograma de P0 é do Gerente de projeto; datas 
 ## 10. Segurança da informação (ISO 19650-5)
 
 Triagem de segurança: o projeto é residência unifamiliar privada, sem indicação de ativo sensível. Contém **informação pessoal e comercial do cliente** (endereço, planta da residência). Pela NBR ISO 19650-5:2025, item 4.9, uma abordagem voltada à segurança é requerida quando o empreendimento ou informações de terceiros forem considerados sensíveis; aqui adota-se abordagem proporcional mínima. O processo de triagem de segurança (NBR ISO 19650-5:2025, item 4.7, Figura 3) deve ser aplicado; o desfecho ST4 ("proteger quaisquer informações comerciais e pessoais sensíveis") é o que se presume aqui, mas o encaminhamento da Figura 3 (respostas A/B) não veio legível no texto e fica a confirmar pelo humano responsável:
-- repositório git privado; sem publicação do modelo, IFC ou pranchas fora do time antes do P6;
+- repositório git privado durante o projeto; sem publicação do modelo, IFC ou pranchas fora do time antes do P6. Após o fechamento do P6, o case foi publicado como portfólio com autorização do proprietário (sem endereço, matrícula nem dados pessoais);
 - sem dados pessoais do cliente dentro do IFC (nome, CPF) além do necessário nos carimbos de prancha;
 - nada sai para cliente, prefeitura ou Corpo de Bombeiros antes do P6.
 A classificação formal de sensibilidade é decisão do humano responsável (ver pendências).
